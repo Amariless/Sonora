@@ -150,6 +150,10 @@ No account and no tracking. Sonora only goes online for the update check and for
 <summary><b>What's new in 1.4</b></summary>
 <br>
 
+**1.4.1**
+
+- Lyrics sync editor: hold the arrows that move every marker to keep moving them, or click the number and type the offset.
+
 **1.4.0**
 
 - Mini player: right-click opens a menu with your skins, its size, its position and its settings. Ctrl + wheel changes its size, and each skin remembers its own.
