@@ -48,8 +48,8 @@ Your music on a real CRT screen: curved glass, glow, reflections on the frame an
 </p>
 
 <p align="center">
-  <img src="docs/05-console-screens.jpg" alt="Several of the 20 screens: amber, green phosphor, blue home computer, worn television and more" width="100%">
-  <br><b>20 screens</b>, each with its own font, color and tube. You can adjust every one, and it remembers your changes.
+  <img src="docs/05-console-screens.jpg" alt="Several of the 21 screens: amber, green phosphor, blue home computer, worn television and more" width="100%">
+  <br><b>21 screens</b>, each with its own font, color and tube. You can adjust every one, and it remembers your changes.
 </p>
 
 The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) by Filippo Scognamiglio, through [this fork](https://github.com/Amariless/cool-retro-term).
@@ -59,7 +59,7 @@ The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retr
 <table>
 <tr>
 <td width="42%"><img src="docs/07-winamp.png" alt="The mini player as classic Winamp: main window, equalizer and playlist, one under the other"></td>
-<td valign="top"><br>Drop a skin on the window, choose it in Themes, and the mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora.<br><br>
+<td valign="top"><br>Drop a skin on the window and the mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora, and the theme of the app stays as it is. Right-click to switch between your skins.<br><br>
 <b>Classic skins</b> (<code>.wsz</code>), drawn by <a href="https://github.com/captbaritone/webamp">Webamp</a>: main window, equalizer, playlist, visualizer and shade mode.<br><br>
 <b>Modern skins</b> (<code>.wal</code>), experimental: free shapes, sliding drawers and color themes. Some of them may not work well yet.<br><br>
 The <a href="https://skins.webamp.org">Winamp Skin Museum</a> has thousands to choose from.<br><br>
@@ -130,8 +130,19 @@ No account and no tracking. Sonora only goes online for the update check and for
 </details>
 
 <details>
-<summary><b>What's new in 1.0</b></summary>
+<summary><b>What's new in 1.1</b></summary>
 <br>
+
+**1.1.0**
+
+- Winamp skins are now a choice for the mini player only, each with a real preview. Right-click the mini player to switch between them.
+- Optional title bar buttons for the mini player and for console mode. Mini player settings moved to *Appearance*.
+- Theme previews use covers from your own library.
+- When one song is set to repeat, Sonora always shows it, even if you hid the repeat button.
+- Console mode: color themes with several tones, the new Acid Orb theme, softer Long Persistence and Worn Television, and click to pause.
+- Console mode fixes: the wheel, the sliders, resetting colors and the flicker of short fades.
+- Keyboard shortcuts for every mode, which you can change in *Settings*.
+- Every window fits the screen it opens on.
 
 **1.0.1**
 
