@@ -48,25 +48,41 @@ Your music on a real CRT screen: curved glass, glow, reflections on the frame an
 </p>
 
 <p align="center">
-  <img src="docs/05-console-screens.jpg" alt="Several of the 21 screens: amber, green phosphor, blue home computer, worn television and more" width="100%">
-  <br><b>21 screens</b>, each with its own font, color and tube. You can adjust every one, and it remembers your changes.
+  <img src="docs/05-console-screens.jpg" alt="Several of the 23 screens: amber, green phosphor, blue home computer, worn television and more" width="100%">
+  <br><b>23 screens</b>, each with its own font, color and tube. You can adjust every one, and it remembers your changes.
 </p>
 
 The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) by Filippo Scognamiglio, through [this fork](https://github.com/Amariless/cool-retro-term).
 
-### Real Winamp skins
+### Winamp and Windows Media Player skins
+
+The mini player can wear the skins you remember. Drop one on the window, or right-click the mini player to switch.
+
+#### Winamp
 
 <table>
 <tr>
 <td width="42%"><img src="docs/07-winamp.png" alt="The mini player as classic Winamp: main window, equalizer and playlist, one under the other"></td>
-<td valign="top"><br>Drop a skin on the window and the mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora, and the theme of the app stays as it is. Right-click to switch between your skins.<br><br>
+<td valign="top"><br>The mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora, and the theme of the app stays as it is. Right-click to switch between your skins.<br><br>
 <b>Classic skins</b> (<code>.wsz</code>), drawn by <a href="https://github.com/captbaritone/webamp">Webamp</a>: main window, equalizer, playlist, visualizer and shade mode.<br><br>
 <b>Modern skins</b> (<code>.wal</code>), experimental: free shapes, sliding drawers and color themes. Some of them may not work well yet.<br><br>
-<b>Windows Media Player skins</b> (<code>.wmz</code>), experimental and only on Linux, drawn by the engine of <a href="https://github.com/data-tuna/nts-desktop-wmp">nts-desktop-wmp</a>. With their extra windows, fades, animated pictures and sounds. Many work only in part. They run isolated, without access to your files or the internet.<br><br>
 The <a href="https://skins.webamp.org">Winamp Skin Museum</a> has thousands to choose from.<br><br>
 <sub>The skin in the picture was made for this project. Sonora does not include Winamp skins.</sub></td>
 </tr>
 </table>
+
+#### Windows Media Player
+
+Skins in <code>.wmz</code> format work too, on Linux only and still experimental. They are drawn by the engine of [nts-desktop-wmp](https://github.com/data-tuna/nts-desktop-wmp) and run isolated, without access to your files or the internet.
+
+- Extra windows such as the playlist and the equalizer, drop-down menus, fades, animated pictures and sounds.
+- Shuffle, repeat, equalizer presets, star ratings and the cover in the video area.
+- Sonora's own visualizers inside the skin, if you turn them on in *Settings → Appearance → Mini player*.
+- Right-click for the mini player options. Hold Ctrl and scroll to resize it.
+
+Not everything works: skins cannot play video or choose playlists from inside, and a few behave only in part.
+
+Sonora does not include any of these skins.
 
 ### Themes for the whole window
 
@@ -131,8 +147,16 @@ No account and no tracking. Sonora only goes online for the update check and for
 </details>
 
 <details>
-<summary><b>What's new in 1.3</b></summary>
+<summary><b>What's new in 1.4</b></summary>
 <br>
+
+**1.4.0**
+
+- Mini player: right-click opens a menu with your skins, its size, its position and its settings. Ctrl + wheel changes its size, and each skin remembers its own.
+- You can choose whether Sonora opens in the normal window, the mini player or console mode.
+- Windows Media Player skins (`.wmz`, Linux only): shuffle, repeat, star ratings, equalizer presets, drop-down menus and the cover in the video area now work, and more skins look right.
+- Those skins can also show Sonora's own visualizers. It is off by default: turn it on in *Settings → Appearance*.
+- Console mode: new screens with their own backdrop and sounds, and its options are also in *Settings*.
 
 **1.3.0**
 
