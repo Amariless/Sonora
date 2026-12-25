@@ -62,6 +62,7 @@ The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retr
 <td valign="top"><br>Drop a skin on the window and the mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora, and the theme of the app stays as it is. Right-click to switch between your skins.<br><br>
 <b>Classic skins</b> (<code>.wsz</code>), drawn by <a href="https://github.com/captbaritone/webamp">Webamp</a>: main window, equalizer, playlist, visualizer and shade mode.<br><br>
 <b>Modern skins</b> (<code>.wal</code>), experimental: free shapes, sliding drawers and color themes. Some of them may not work well yet.<br><br>
+<b>Windows Media Player skins</b> (<code>.wmz</code>), experimental and only on Linux, drawn by the engine of <a href="https://github.com/data-tuna/nts-desktop-wmp">nts-desktop-wmp</a>. Many work only in part. They run isolated, without access to your files or the internet.<br><br>
 The <a href="https://skins.webamp.org">Winamp Skin Museum</a> has thousands to choose from.<br><br>
 <sub>The skin in the picture was made for this project. Sonora does not include Winamp skins.</sub></td>
 </tr>
@@ -130,8 +131,14 @@ No account and no tracking. Sonora only goes online for the update check and for
 </details>
 
 <details>
-<summary><b>What's new in 1.1</b></summary>
+<summary><b>What's new in 1.2</b></summary>
 <br>
+
+**1.2.0**
+
+- On Linux, the mini player also takes Windows Media Player skins (`.wmz`), as an experiment.
+- On Linux, the interface can no longer reach the internet by itself. Lyrics, scrobbling and updates work as before.
+- A skin that cannot be opened no longer leaves the mini player empty.
 
 **1.1.0**
 
