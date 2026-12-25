@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Sonora/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Sonora?label=version&color=e8a33d" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Sonora/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Sonora.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-GPL--3.0-3d444d" alt="GPL 3.0 license">
   <img src="https://img.shields.io/badge/platform-Windows_|_Linux-3d444d" alt="Windows and Linux">
 </p>
