@@ -30,11 +30,11 @@ The first time you open it, a short welcome asks for your music folder, a theme,
 
 <table>
 <tr>
-<td width="50%"><img src="docs/02-cinema-mode.png" alt="Cinema mode: a full-screen visualizer with the lyrics on top"></td>
+<td width="50%"><img src="docs/02-mini-alienware.png" alt="The mini player wearing the Alienware Invader skin, with its playlist, equalizer and visualizer windows"></td>
 <td width="50%"><img src="docs/03-lyrics-sync.png" alt="The lyrics sync editor with the waveform and a marker on every line"></td>
 </tr>
 <tr>
-<td valign="top"><b>Cinema mode.</b> The whole screen becomes a MilkDrop visualization that reacts to the music, with the lyrics floating on top. It can change with every song or every few seconds, and you can keep favorites and hide the ones you don't like.</td>
+<td valign="top"><b>A mini player with any face.</b> A small window that stays out of the way, with Sonora's own look or a Winamp or Windows Media Player skin. Here it wears <i>Alienware Invader</i> by The Skins Factory, a Windows Media Player skin that Sonora does not include.</td>
 <td valign="top"><b>Lyrics that follow the song.</b> From <code>.lrc</code> files next to your songs, from their tags, or looked up online (LRCLIB and NetEase; optional). No synced lyrics? Play the song and tap a key on each line, with the waveform as a guide.</td>
 </tr>
 </table>
@@ -47,9 +47,65 @@ Your music on a real CRT screen: curved glass, glow, reflections on the frame an
   <img src="docs/04-console.png" alt="Console mode with the Colour Television screen: a list of songs on a curved tube" width="100%">
 </p>
 
+<details>
+<summary><b>See all 27 screens</b></summary>
+<br>
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/console/green-core.jpg" alt="The Green Core screen"><br><sub>Green Core</sub></td>
+<td align="center" width="33%"><img src="docs/console/blue-ribbon.jpg" alt="The Blue Ribbon screen"><br><sub>Blue Ribbon</sub></td>
+<td align="center" width="33%"><img src="docs/console/acid-orb.jpg" alt="The Acid Orb screen"><br><sub>Acid Orb</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/teletext.jpg" alt="The Teletext screen"><br><sub>Teletext</sub></td>
+<td align="center" width="33%"><img src="docs/console/vhs-rental.jpg" alt="The VHS rental screen"><br><sub>VHS rental</sub></td>
+<td align="center" width="33%"><img src="docs/console/oscilloscope.jpg" alt="The Oscilloscope screen"><br><sub>Oscilloscope</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/pocket-lcd.jpg" alt="The Pocket LCD screen"><br><sub>Pocket LCD</sub></td>
+<td align="center" width="33%"><img src="docs/console/default-amber.jpg" alt="The Default amber screen"><br><sub>Default amber</sub></td>
+<td align="center" width="33%"><img src="docs/console/amber-monitor.jpg" alt="The Amber monitor screen"><br><sub>Amber monitor</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/green-phosphor-monitor.jpg" alt="The Green phosphor monitor screen"><br><sub>Green phosphor monitor</sub></td>
+<td align="center" width="33%"><img src="docs/console/colour-television.jpg" alt="The Colour television screen"><br><sub>Colour television</sub></td>
+<td align="center" width="33%"><img src="docs/console/worn-television.jpg" alt="The Worn television screen"><br><sub>Worn television</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/long-persistence.jpg" alt="The Long persistence screen"><br><sub>Long persistence</sub></td>
+<td align="center" width="33%"><img src="docs/console/clean-lcd.jpg" alt="The Clean LCD screen"><br><sub>Clean LCD</sub></td>
+<td align="center" width="33%"><img src="docs/console/monochrome-green.jpg" alt="The Monochrome Green screen"><br><sub>Monochrome Green</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/deep-blue.jpg" alt="The Deep Blue screen"><br><sub>Deep Blue</sub></td>
+<td align="center" width="33%"><img src="docs/console/commodore-64.jpg" alt="The Commodore 64 screen"><br><sub>Commodore 64</sub></td>
+<td align="center" width="33%"><img src="docs/console/commodore-pet.jpg" alt="The Commodore PET screen"><br><sub>Commodore PET</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/apple-2.jpg" alt="The Apple ][ screen"><br><sub>Apple ][</sub></td>
+<td align="center" width="33%"><img src="docs/console/atari-400.jpg" alt="The Atari 400 screen"><br><sub>Atari 400</sub></td>
+<td align="center" width="33%"><img src="docs/console/ibm-vga-8x16.jpg" alt="The IBM VGA 8x16 screen"><br><sub>IBM VGA 8x16</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/ibm-3278-reborn.jpg" alt="The IBM 3278 Reborn screen"><br><sub>IBM 3278 Reborn</sub></td>
+<td align="center" width="33%"><img src="docs/console/neon-cyan.jpg" alt="The Neon Cyan screen"><br><sub>Neon Cyan</sub></td>
+<td align="center" width="33%"><img src="docs/console/ghost-terminal.jpg" alt="The Ghost Terminal screen"><br><sub>Ghost Terminal</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/console/plasma.jpg" alt="The Plasma screen"><br><sub>Plasma</sub></td>
+<td align="center" width="33%"><img src="docs/console/boring.jpg" alt="The Boring screen"><br><sub>Boring</sub></td>
+<td align="center" width="33%"><img src="docs/console/e-ink.jpg" alt="The E-Ink screen"><br><sub>E-Ink</sub></td>
+</tr>
+</table>
+</div>
+
+</details>
+
 <p align="center">
-  <img src="docs/05-console-screens.jpg" alt="Several of the 23 screens: amber, green phosphor, blue home computer, worn television and more" width="100%">
-  <br><b>23 screens</b>, each with its own font, color and tube. You can adjust every one, and it remembers your changes.
+  <img src="docs/05-console-screens.jpg" alt="Six of the screens: green core, colour television, Commodore 64, VHS rental, teletext and pocket LCD" width="100%">
+  <br><b>27 screens</b>, some with their own shape, like a teletext page or a rental video tape. Each has its own font, color and tube; you can adjust every one, and it remembers your changes.
 </p>
 
 The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) by Filippo Scognamiglio, through [this fork](https://github.com/Amariless/cool-retro-term).
@@ -58,41 +114,89 @@ The effect comes from [cool-retro-term](https://github.com/Swordfish90/cool-retr
 
 The mini player can wear the skins you remember. Drop one on the window, or right-click the mini player to switch.
 
+**Browse them without leaving Sonora.** *Settings → Appearance* has a skin browser with previews: search, add one and use it right away. Each skin downloads from the public archive that hosts it. The [Windows Media Player list](skins/README.md) is here too, to look through and download one by one.
+
 #### Winamp
 
+The mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora, and the theme of the app stays as it is. Right-click to switch between your skins.
+
+<div align="center">
 <table>
 <tr>
-<td width="42%"><img src="docs/07-winamp.png" alt="The mini player as classic Winamp: main window, equalizer and playlist, one under the other"></td>
-<td valign="top"><br>The mini player becomes Winamp, with its windows, menus, buttons and animations. Your songs, queue and equalizer are the ones in Sonora, and the theme of the app stays as it is. Right-click to switch between your skins.<br><br>
-<b>Classic skins</b> (<code>.wsz</code>), drawn by <a href="https://github.com/captbaritone/webamp">Webamp</a>: main window, equalizer, playlist, visualizer and shade mode.<br><br>
-<b>Modern skins</b> (<code>.wal</code>), experimental: free shapes, sliding drawers and color themes. Some of them may not work well yet.<br><br>
-The <a href="https://skins.webamp.org">Winamp Skin Museum</a> has thousands to choose from.<br><br>
-<sub>The skin in the picture was made for this project. Sonora does not include Winamp skins.</sub></td>
+<td align="center" width="33%" valign="top"><img src="docs/07-winamp.png" width="260" alt="The mini player as classic Winamp: main window, equalizer and playlist, one under the other"><br><sub>A skin made for this project</sub></td>
+<td align="center" width="33%" valign="top"><img src="docs/skins/winamp-base-2.91.png" width="260" alt="The mini player wearing the original Winamp 2.91 skin"><br><sub><b>Winamp 2.91</b>, the original look, by Nullsoft</sub></td>
+<td align="center" width="33%" valign="top"><img src="docs/skins/winamp-classified.png" width="260" alt="The mini player wearing the Winamp5 Classified skin, blue and silver"><br><sub><b>Winamp5 Classified</b> by Sven Kistner, Zarko Jovic, GuidoD and Wildrose-Wally</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><img src="docs/skins/winamp-garfield.png" width="260" alt="The mini player wearing the GarfieldAmp skin, orange with the cartoon cat"><br><sub><b>GarfieldAmp</b> by Daniel Au</sub></td>
+<td align="center" width="33%" valign="top"><img src="docs/skins/winamp-pipboy.png" width="260" alt="The mini player wearing the Fallout Pip-Boy 2000 skin, worn green metal"><br><sub><b>Fallout Pip-Boy 2000</b></sub></td>
+<td align="center" width="33%" valign="top"><img src="docs/skins/winamp-dj-lain.png" width="260" alt="The mini player wearing the DJ LAIN Winamp skin"><br><sub><b>DJ LAIN</b></sub></td>
 </tr>
 </table>
+</div>
+
+- **Classic skins** (<code>.wsz</code>), drawn by [Webamp](https://github.com/captbaritone/webamp): main window, equalizer, playlist, visualizer and shade mode.
+- **Modern skins** (<code>.wal</code>), experimental: free shapes, sliding drawers and color themes. Some of them may not work well yet.
+
+The [Winamp Skin Museum](https://skins.webamp.org) has thousands to choose from. The skins above belong to their authors, and Sonora does not include them.
 
 #### Windows Media Player
 
-Skins in <code>.wmz</code> format work too, on Linux only and still experimental. They are drawn by the engine of [nts-desktop-wmp](https://github.com/data-tuna/nts-desktop-wmp) and run isolated, without access to your files or the internet.
+Skins in <code>.wmz</code> format work too. They are drawn by the engine of [nts-desktop-wmp](https://github.com/data-tuna/nts-desktop-wmp) and run isolated, without access to your files, to Sonora or to the internet.
+
+<div align="center">
+<table>
+<tr>
+<td align="center" colspan="3"><img src="docs/skins/wmp-headspace.png" width="300" alt="Sonora's mini player wearing the Headspace skin: a green head with speakers and a screen"><br><sub><b>Headspace</b> by Microsoft, one of the best known skins of its time</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/skins/wmp-cyberchannel.png" alt="Sonora's mini player wearing the cyberchannel skin"><br><sub><b>cyberchannel</b> by sign define</sub></td>
+<td align="center" width="33%"><img src="docs/skins/wmp-ducky.png" alt="Sonora's mini player wearing the Ducky skin"><br><sub><b>Ducky</b> by wotch.com</sub></td>
+<td align="center" width="33%"><img src="docs/skins/wmp-springflower.png" alt="Sonora's mini player wearing the springflower skin"><br><sub><b>springflower</b> by Ed Averett</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/skins/wmp-gnome.png" alt="Sonora's mini player wearing the gnome skin"><br><sub><b>gnome</b> by Marcus Johnson and Jennifer Young</sub></td>
+<td align="center" width="33%"><img src="docs/skins/wmp-zengarden.png" alt="Sonora's mini player wearing the Zengarden skin"><br><sub><b>Zengarden</b> by Ed Averett</sub></td>
+<td align="center" width="33%"><img src="docs/skins/wmp-mandalay.png" alt="Sonora's mini player wearing the Mandalay skin"><br><sub><b>Mandalay</b> by doodle, SkinWerkz</sub></td>
+</tr>
+</table>
+</div>
 
 - Extra windows such as the playlist and the equalizer, drop-down menus, fades, animated pictures and sounds.
 - Shuffle, repeat, equalizer presets, star ratings and the cover in the video area.
 - Sonora's own visualizers inside the skin, if you turn them on in *Settings → Appearance → Mini player*.
 - Right-click for the mini player options. Hold Ctrl and scroll to resize it.
 
-Not everything works: skins cannot play video or choose playlists from inside, and a few behave only in part.
+Skins cannot play video (the cover art goes there instead), read or burn discs, or open web pages. Many can switch playlists from the menu above their list.
 
-Sonora does not include any of these skins.
+You can find thousands in the [Windows Media Player Skins Archive](https://wmpskinsarchive.neocities.org/) and in [this collection on archive.org](https://archive.org/details/windowsmediaplayerskinscollection). The skins in the pictures belong to their authors and are not included with Sonora.
 
 ### Themes for the whole window
 
-<p align="center">
-  <img src="docs/06-glass.png" alt="Sonora with the Glass theme: translucent panels over a blue sky and green hills" width="100%">
-</p>
+Sonora (dark, in the first picture, and light), System, Trace, Coral (dark and light), Moss, 1-bit (light and dark) and Turbo. You can change the colors of each theme and the filter of the big covers, and the theme list says which ones use more of your computer.
 
-**Glass** (in the picture) brings back glossy buttons, translucent panels and a bright sky; its controls are adapted from [7.css](https://github.com/khang-nd/7.css) by Khang Nguyen Duy. There are also Sonora and Native, both in dark and light, System (your desktop colors), Groove, Trace, Neon and Moss. The theme list says which ones use more of your computer.
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/themes/sonora-light.jpg" alt="Sonora with the Sonora (light) theme"><br><sub><b>Sonora (light)</b></sub></td>
+<td align="center" width="50%"><img src="docs/themes/system.jpg" alt="Sonora with the System, your desktop colors theme"><br><sub><b>System, your desktop colors</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="docs/themes/trace.jpg" alt="Sonora with the Trace theme"><br><sub><b>Trace</b></sub></td>
+<td align="center" width="50%"><img src="docs/themes/coral.jpg" alt="Sonora with the Coral theme"><br><sub><b>Coral</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="docs/themes/moss.jpg" alt="Sonora with the Moss theme"><br><sub><b>Moss</b></sub></td>
+<td align="center" width="50%"><img src="docs/themes/1-bit-light.jpg" alt="Sonora with the 1-bit (light) theme"><br><sub><b>1-bit (light)</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="docs/themes/1-bit-dark.jpg" alt="Sonora with the 1-bit (dark) theme"><br><sub><b>1-bit (dark)</b></sub></td>
+<td align="center" width="50%"><img src="docs/themes/turbo.jpg" alt="Sonora with the Turbo theme"><br><sub><b>Turbo</b></sub></td>
+</tr>
+</table>
+</div>
 
-**Make your own.** A theme is a folder or a `.zip` with a small text file and, if you like, images, cursors and sounds. Install it from *Settings → Appearance → Themes*. The [theme guide](https://github.com/Amariless/Sonora-source/blob/main/docs/themes.md) explains every option.
+**Make your own.** A theme is a folder or a `.zip` with a small text file and, if you like, images, cursors and sounds. Install it from *Settings → Appearance → Themes*. The [theme guide](https://github.com/Amariless/Sonora-source/blob/main/GUIDE/make-a-theme.md) explains every option; the [full guide](https://github.com/Amariless/Sonora-source/blob/main/GUIDE/README.md) covers the rest.
 
 ### And the basics
 
@@ -101,6 +205,7 @@ Sonora does not include any of these skins.
 <td width="50%"><img src="docs/08-welcome.png" alt="The first step of the welcome, with the language choices"></td>
 <td valign="top"><br><b>Ready in a minute.</b> The welcome sets your language, music folder, look, playlists and lyrics.<br><br>
 <b>Browse your way.</b> Library, artists, albums and genres, plus smart lists: most played, recently added and songs you haven't heard in a while.<br><br>
+<b>Cinema mode.</b> The whole screen becomes a MilkDrop visualization that reacts to the music, with the lyrics floating on top, or a calm background with the cover.<br><br>
 <b>Colors from the cover.</b> The side panel and cinema mode can take their color from the cover that is playing.</td>
 </tr>
 </table>
@@ -143,6 +248,21 @@ Sonora does not include any of these skins.
 <br>
 
 No account and no tracking. Sonora only goes online for the update check and for what you turn on: lyrics lookups, Last.fm, ListenBrainz, Discord, and the birthplace of your artists in Unwrapped.
+
+</details>
+
+<details>
+<summary><b>What's new in 1.5</b></summary>
+<br>
+
+- **Skin browser**: find Winamp and Windows Media Player skins and add them without leaving Sonora.
+- **Themes**: 1-bit (light and dark) and Turbo are new. Native is now called Coral. Glass, Groove and Neon are gone.
+- **Console mode**: lyrics, search, genres, profile and volume on the screen, four themes with their own shape and 12 cover filters.
+- **Mini player**: it drags without stutter, Ctrl + wheel resizes it around the pointer, and opening its menu no longer freezes the window on Linux.
+- **Windows Media Player skins** (`.wmz`) now work on Windows too. The search box, playlist list, cover and time counter work, many more skins look right, and they use much less processor.
+- Skipping many songs in a row no longer hangs the window.
+- Lower processor use while paused, and faster library scans.
+- A [user guide](https://github.com/Amariless/Sonora-source/tree/main/GUIDE), including how to make themes and skins.
 
 </details>
 
@@ -202,7 +322,6 @@ No account and no tracking. Sonora only goes online for the update check and for
 
 - **Console mode**, with 20 CRT screens you can adjust.
 - **Winamp skins that work like Winamp**: the classic ones (`.wsz`) complete, and the modern ones (`.wal`) as an experiment.
-- **Glass**, a new theme for the whole window.
 - The theme list shows a real preview, and says which themes use more resources.
 - You can install themes from a folder or a `.zip`.
 - A switch to turn icon animations off, and a new motion for shuffle.
