@@ -1,0 +1,4289 @@
+{
+ "version": 1,
+ "skins": [
+  {
+   "name": "-Basic- Deluxe",
+   "file": "-Basic- Deluxe.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/-Basic-%20Deluxe.wmz",
+   "sha1": "f3b9f2414a7b8cb41b50a57773dfbe1a496d6091",
+   "size": 111224,
+   "preview": "preview/f3b9f2414a7b.webp",
+   "works": true
+  },
+  {
+   "name": "10019",
+   "file": "10019.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/10019.wmz",
+   "sha1": "fb82279fb6e38dc6ea0381f4c9911ac58444982e",
+   "size": 95064,
+   "preview": "preview/fb82279fb6e3.webp",
+   "works": true
+  },
+  {
+   "name": "5kin",
+   "file": "5kin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/5kin.wmz",
+   "sha1": "e32d0136fda15f509bab45d6ed8b6dd8e6616c35",
+   "size": 316238,
+   "preview": "preview/e32d0136fda1.webp",
+   "works": true
+  },
+  {
+   "name": "9SeriesDefault",
+   "file": "9SeriesDefault.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/9SeriesDefault.wmz",
+   "sha1": "3b96fe17bf988a5e45bae165a8e495801dedb89f",
+   "size": 224345,
+   "preview": "preview/3b96fe17bf98.webp",
+   "works": true
+  },
+  {
+   "name": "9SeriesDefault e3b4",
+   "file": "9SeriesDefault__e3b4.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/9SeriesDefault.wmz",
+   "sha1": "e3b4b59f5dba337b37ee24ab0e7f640fc73d6001",
+   "size": 176578,
+   "preview": "preview/e3b4b59f5dba.webp",
+   "works": true
+  },
+  {
+   "name": "@simple",
+   "file": "@simple.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/%40simple.wmz",
+   "sha1": "e722beb34d49bc29b62432d922d78c96dedcfa65",
+   "size": 18448,
+   "preview": "preview/e722beb34d49.webp",
+   "works": true
+  },
+  {
+   "name": "Abstract",
+   "file": "Abstract.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Abstract.wmz",
+   "sha1": "c6c934a9d89d47f079833debb6f40ccde1ddf58d",
+   "size": 28038,
+   "preview": "preview/c6c934a9d89d.webp",
+   "works": true
+  },
+  {
+   "name": "activate",
+   "file": "activate.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/activate.wmz",
+   "sha1": "76208d28eeb59da9bcb4440b59936c1ddfb6bd33",
+   "size": 522626,
+   "preview": "preview/76208d28eeb5.webp",
+   "works": true
+  },
+  {
+   "name": "Age of Mythology MP7",
+   "file": "Age_of_Mythology_MP7.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Age_of_Mythology_MP7.wmz",
+   "sha1": "2fb7f3d38fffb01364f8b93461884932c5cc48ce",
+   "size": 1562237,
+   "preview": "preview/2fb7f3d38fff.webp",
+   "works": true
+  },
+  {
+   "name": "Age of Mythology MPXP",
+   "file": "Age_of_Mythology_MPXP.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Age_of_Mythology_MPXP.wmz",
+   "sha1": "6be8c8f86aa3b6bba32823075b9dc9b2674ea460",
+   "size": 1602734,
+   "preview": "preview/6be8c8f86aa3.webp",
+   "works": true
+  },
+  {
+   "name": "aikon2",
+   "file": "aikon2.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/aikon2.wmz",
+   "sha1": "10778d10bdfff265e1e70f71bcf1ceb165dd1012",
+   "size": 25798,
+   "preview": "preview/10778d10bdff.webp",
+   "works": true
+  },
+  {
+   "name": "AlienMorph",
+   "file": "AlienMorph.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/AlienMorph.wmz",
+   "sha1": "08065f83df60e1075e26c5a94ba3f5fb0de9e35e",
+   "size": 9792590,
+   "preview": "preview/08065f83df60.webp",
+   "works": true
+  },
+  {
+   "name": "AlienTechnology",
+   "file": "AlienTechnology.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/AlienTechnology.wmz",
+   "sha1": "04d2e285605e56065901404d7e3dd21a5d0bb568",
+   "size": 1136108,
+   "preview": "preview/04d2e285605e.webp",
+   "works": true
+  },
+  {
+   "name": "Alienware Darkstar WMP11",
+   "file": "Alienware_Darkstar_WMP11.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Alienware_Darkstar_WMP11.wmz",
+   "sha1": "1327cdea4e29eb82854a8115af0d92538133f557",
+   "size": 10002235,
+   "preview": "preview/1327cdea4e29.webp",
+   "works": true
+  },
+  {
+   "name": "Alienware Invader by The Skins Factory",
+   "file": "Alienware_Invader_by_The_Skins_Factory.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Alienware_Invader_by_The_Skins_Factory.wmz",
+   "sha1": "f279a1956079d86c9c6f3f56e2fed4ef2f3385e5",
+   "size": 60530991,
+   "preview": "preview/f279a1956079.webp",
+   "works": true
+  },
+  {
+   "name": "AlienwareTeleport",
+   "file": "AlienwareTeleport.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/AlienwareTeleport.wmz",
+   "sha1": "0c8f1b48409654d9a208ed010ba06d1b3190c190",
+   "size": 9792568,
+   "preview": "preview/0c8f1b484096.webp",
+   "works": true
+  },
+  {
+   "name": "ALXMorph",
+   "file": "ALXMorph.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/ALXMorph.wmz",
+   "sha1": "31778f73b59d5c22ded8108852ae6ba2968571e3",
+   "size": 15152048,
+   "preview": "preview/31778f73b59d.webp",
+   "works": true
+  },
+  {
+   "name": "ALXVortex",
+   "file": "ALXVortex.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/ALXVortex.wmz",
+   "sha1": "6cfe72810b3c33c3104f5d624c535b7916777242",
+   "size": 15152748,
+   "preview": "preview/6cfe72810b3c.webp",
+   "works": true
+  },
+  {
+   "name": "amped2",
+   "file": "amped2.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/amped2.wmz",
+   "sha1": "42cec452cc0e360e32769b3a939da2e248952a54",
+   "size": 806908,
+   "preview": "preview/42cec452cc0e.webp",
+   "works": true
+  },
+  {
+   "name": "anemone",
+   "file": "anemone.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/anemone.wmz",
+   "sha1": "77be857eb2565f32448e7ee3f99efee8c2a234a4",
+   "size": 456604,
+   "preview": "preview/77be857eb256.webp",
+   "works": true
+  },
+  {
+   "name": "Animal Crossing",
+   "file": "Animal Crossing.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Animal%20Crossing.wmz",
+   "sha1": "f2348e03562d03850ffd911db4b1e901447489fb",
+   "size": 284732,
+   "preview": "preview/f2348e03562d.webp",
+   "works": true
+  },
+  {
+   "name": "anime",
+   "file": "anime.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/anime.wmz",
+   "sha1": "b6f781e1a7cc9d9cc5e6770e82a103e297e0fbe3",
+   "size": 418253,
+   "preview": "preview/b6f781e1a7cc.webp",
+   "works": true
+  },
+  {
+   "name": "aoe",
+   "file": "aoe.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/aoe.wmz",
+   "sha1": "898d4e14d78eb89f6281faa882ce89e13e9bae33",
+   "size": 135384,
+   "preview": "preview/898d4e14d78e.webp",
+   "works": true
+  },
+  {
+   "name": "AppleMiniPlayer1-0",
+   "file": "AppleMiniPlayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/AppleMiniPlayer1-0.wmz",
+   "sha1": "841ad301d5c74f112e55afcd8e38430aeddf2d0c",
+   "size": 67420,
+   "preview": "preview/841ad301d5c7.webp",
+   "works": true
+  },
+  {
+   "name": "Aquarium",
+   "file": "Aquarium.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Aquarium.wmz",
+   "sha1": "4a7c3a6984a533bb5c13a1c9f9a79d3bb41e5e2a",
+   "size": 1382935,
+   "preview": "preview/4a7c3a6984a5.webp",
+   "works": true
+  },
+  {
+   "name": "Arizona Diamondbacks XP",
+   "file": "Arizona Diamondbacks XP.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Arizona%20Diamondbacks%20XP.wmz",
+   "sha1": "9fe9b3292af367aa4a124700271d4538bdab8917",
+   "size": 1285806,
+   "preview": "preview/9fe9b3292af3.webp",
+   "works": true
+  },
+  {
+   "name": "Asimov Radio",
+   "file": "Asimov_Radio.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Asimov_Radio.wmz",
+   "sha1": "a683d04ba82e0ae60d6f5904350f0d5a3b0aaf1a",
+   "size": 598341,
+   "preview": "preview/a683d04ba82e.webp",
+   "works": true
+  },
+  {
+   "name": "audio2",
+   "file": "audio2.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/audio2.wmz",
+   "sha1": "cf000ec427925b308b60e57bb15b92694c6cad28",
+   "size": 779637,
+   "preview": "preview/cf000ec42792.webp",
+   "works": true
+  },
+  {
+   "name": "AutoToneMP31-0",
+   "file": "AutoToneMP31-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/AutoToneMP31-0.wmz",
+   "sha1": "7e95f54734ec4e3784f315971e5709253eb79e42",
+   "size": 31327,
+   "preview": "preview/7e95f54734ec.webp",
+   "works": true
+  },
+  {
+   "name": "Back to the Future Trilogy",
+   "file": "Back to the Future Trilogy.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Back%20to%20the%20Future%20Trilogy.wmz",
+   "sha1": "0a1e666ddb50bcd4d940225446816c632366e229",
+   "size": 1639408,
+   "preview": "preview/0a1e666ddb50.webp",
+   "works": true
+  },
+  {
+   "name": "Bar Odisseia",
+   "file": "Bar_Odisseia.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Bar_Odisseia.wmz",
+   "sha1": "fef7c3c3879d79a9554f80f22caea9e3e3d041d8",
+   "size": 353206,
+   "preview": "preview/fef7c3c3879d.webp",
+   "works": true
+  },
+  {
+   "name": "BarAudioPlayer1-0",
+   "file": "BarAudioPlayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BarAudioPlayer1-0.wmz",
+   "sha1": "d271e44b8dae016e71e87a45043bc76703fdda40",
+   "size": 43676,
+   "preview": "preview/d271e44b8dae.webp",
+   "works": true
+  },
+  {
+   "name": "BASIC1-5 1083691310",
+   "file": "BASIC1-5_1083691310.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BASIC1-5_1083691310.wmz",
+   "sha1": "048b014058ae7c477b57d5f0816959d9acb85804",
+   "size": 41780,
+   "preview": "preview/048b014058ae.webp",
+   "works": true
+  },
+  {
+   "name": "BASIC51-0",
+   "file": "BASIC51-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BASIC51-0.wmz",
+   "sha1": "eab5489e747e9a862989edc12904aae3b9d53b52",
+   "size": 369028,
+   "preview": "preview/eab5489e747e.webp",
+   "works": true
+  },
+  {
+   "name": "BASIC6",
+   "file": "BASIC6.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BASIC6.wmz",
+   "sha1": "31a817ff049d700423609dbbc9f2bdf4392ea322",
+   "size": 1734252,
+   "preview": "preview/31a817ff049d.webp",
+   "works": true
+  },
+  {
+   "name": "Batman Begins",
+   "file": "Batman Begins.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Batman%20Begins.wmz",
+   "sha1": "85880d1deb862f5ee54f0ff3c004de36d1f821ad",
+   "size": 13880708,
+   "preview": "preview/85880d1deb86.webp",
+   "works": true
+  },
+  {
+   "name": "Beck",
+   "file": "Beck.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Beck.wmz",
+   "sha1": "7a4e76dce06a073bfee5ef53a10e94da654dedd3",
+   "size": 213033,
+   "preview": "preview/7a4e76dce06a.webp",
+   "works": true
+  },
+  {
+   "name": "BeMP 7",
+   "file": "BeMP 7.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BeMP%207.wmz",
+   "sha1": "df4ccd231f4bfa9528de5fb8f8f52f7e5205ec72",
+   "size": 63061,
+   "preview": "preview/df4ccd231f4b.webp",
+   "works": true
+  },
+  {
+   "name": "bepcplayer",
+   "file": "bepcplayer.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/bepcplayer.wmz",
+   "sha1": "461c7b1be2428135988bfd6df48ab1e4efbd178d",
+   "size": 50651,
+   "preview": "preview/461c7b1be242.webp",
+   "works": true
+  },
+  {
+   "name": "BigWoody1",
+   "file": "BigWoody1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BigWoody1.wmz",
+   "sha1": "22e370e803214155dfdf70907b022bf9ee5dec7f",
+   "size": 99333,
+   "preview": "preview/22e370e80321.webp",
+   "works": true
+  },
+  {
+   "name": "Biomechanical",
+   "file": "Biomechanical.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Biomechanical.wmz",
+   "sha1": "25f6128c38a91c7e313369eb76871d0e9ee55c4b",
+   "size": 2812880,
+   "preview": "preview/25f6128c38a9.webp",
+   "works": true
+  },
+  {
+   "name": "Blackbar",
+   "file": "Blackbar.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Blackbar.wmz",
+   "sha1": "5bfc1c8f840c00c80823282495ab49e8b3f0bc15",
+   "size": 20045,
+   "preview": "preview/5bfc1c8f840c.webp",
+   "works": true
+  },
+  {
+   "name": "BlackBerry Storm",
+   "file": "BlackBerry_Storm.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BlackBerry_Storm.wmz",
+   "sha1": "51d1e1b11ddb1fd35ba74425640756ba88d8840a",
+   "size": 510896,
+   "preview": "preview/51d1e1b11ddb.webp",
+   "works": true
+  },
+  {
+   "name": "BlackFace",
+   "file": "BlackFace.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BlackFace.wmz",
+   "sha1": "b2e368c843e354e79c3e384a9b9185b027d90a0a",
+   "size": 2318380,
+   "preview": "preview/b2e368c843e3.webp",
+   "works": true
+  },
+  {
+   "name": "BlackNWhite1-0",
+   "file": "BlackNWhite1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BlackNWhite1-0.wmz",
+   "sha1": "9ce06c76b36b045ad2cbc1d92f1b4b77016e0047",
+   "size": 108391,
+   "preview": "preview/9ce06c76b36b.webp",
+   "works": true
+  },
+  {
+   "name": "Blinx",
+   "file": "Blinx.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Blinx.wmz",
+   "sha1": "210801deda3b691043f7bb8faf83d53e2262574e",
+   "size": 1379182,
+   "preview": "preview/210801deda3b.webp",
+   "works": true
+  },
+  {
+   "name": "blip1-0",
+   "file": "blip1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/blip1-0.wmz",
+   "sha1": "eb3b572d21a0f548b007b1484f3f7812cc453f86",
+   "size": 20387,
+   "preview": "preview/eb3b572d21a0.webp",
+   "works": true
+  },
+  {
+   "name": "BLUE TRANSPARENCY",
+   "file": "BLUE TRANSPARENCY.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/BLUE%20TRANSPARENCY.wmz",
+   "sha1": "36d5747009d7955d7a9ff8ed1a3ef0ff5596665c",
+   "size": 3283285,
+   "preview": "preview/36d5747009d7.webp",
+   "works": true
+  },
+  {
+   "name": "BlueCrush MP7",
+   "file": "BlueCrush_MP7.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/BlueCrush_MP7.wmz",
+   "sha1": "6e23873b22458adeae383a7dcbea6475365ea6d8",
+   "size": 1025425,
+   "preview": "preview/6e23873b2245.webp",
+   "works": true
+  },
+  {
+   "name": "BlueCrush MPXP",
+   "file": "BlueCrush_MPXP.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/BlueCrush_MPXP.wmz",
+   "sha1": "936e5271831d2f0f1dba598833adb6a8182b10b5",
+   "size": 1047709,
+   "preview": "preview/936e5271831d.webp",
+   "works": true
+  },
+  {
+   "name": "bluegrid",
+   "file": "bluegrid.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/bluegrid.wmz",
+   "sha1": "c679ded124d00aff99b6938cb269f873cffdeedd",
+   "size": 41466,
+   "preview": "preview/c679ded124d0.webp",
+   "works": true
+  },
+  {
+   "name": "BlueJewel",
+   "file": "BlueJewel.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/BlueJewel.wmz",
+   "sha1": "ee3ab79fdb01a86c25019b329b389072aa675e97",
+   "size": 830201,
+   "preview": "preview/ee3ab79fdb01.webp",
+   "works": true
+  },
+  {
+   "name": "Bluemartian1-0",
+   "file": "Bluemartian1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Bluemartian1-0.wmz",
+   "sha1": "42bf8bb320b49232b8f2965444cd4162fab650eb",
+   "size": 188497,
+   "preview": "preview/42bf8bb320b4.webp",
+   "works": true
+  },
+  {
+   "name": "Bluesky",
+   "file": "Bluesky.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Bluesky.wmz",
+   "sha1": "d0a1f1d63f7927f1ceb4220afd5de5962ce9978a",
+   "size": 176825,
+   "preview": "preview/d0a1f1d63f79.webp",
+   "works": true
+  },
+  {
+   "name": "blueye",
+   "file": "blueye_by_arnitald_d3z3oo.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/blueye_by_arnitald_d3z3oo.wmz",
+   "sha1": "7c7fcce02cd052425cbb6a6fab1afe9cad674e71",
+   "size": 3810413,
+   "preview": "preview/7c7fcce02cd0.webp",
+   "works": true
+  },
+  {
+   "name": "Bravo Fleet Remote Media Terminal",
+   "file": "Bravo Fleet Remote Media Terminal.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Bravo%20Fleet%20Remote%20Media%20Terminal.wmz",
+   "sha1": "09dac628a5a5bb8953a1622f5cb19e27aa0dca11",
+   "size": 90925,
+   "preview": "preview/09dac628a5a5.webp",
+   "works": true
+  },
+  {
+   "name": "BrightSide of WMP",
+   "file": "BrightSide_of_WMP.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/BrightSide_of_WMP.wmz",
+   "sha1": "9df5804c0cfe2b693dc708e03225e20d20293de5",
+   "size": 251819,
+   "preview": "preview/9df5804c0cfe.webp",
+   "works": true
+  },
+  {
+   "name": "Brilliance",
+   "file": "Brilliance.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Brilliance.wmz",
+   "sha1": "a9928fd1ba7ae1807b94b55916b13023b79ca8a0",
+   "size": 789696,
+   "preview": "preview/a9928fd1ba7a.webp",
+   "works": true
+  },
+  {
+   "name": "bruteforce",
+   "file": "bruteforce.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/bruteforce.wmz",
+   "sha1": "a8574cadf19559d0ce1a94f3ca54038cddb2f99d",
+   "size": 1670228,
+   "preview": "preview/a8574cadf195.webp",
+   "works": true
+  },
+  {
+   "name": "Bubble1-0",
+   "file": "Bubble1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Bubble1-0.wmz",
+   "sha1": "14e48430b6ddbfc373f868efe6cc8ef4e923db8a",
+   "size": 9680,
+   "preview": "preview/14e48430b6dd.webp",
+   "works": true
+  },
+  {
+   "name": "Cablemusic",
+   "file": "Cablemusic.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Cablemusic.wmz",
+   "sha1": "b05b24241cfaaa6323276a3d543b41a016004afc",
+   "size": 347634,
+   "preview": "preview/b05b24241cfa.webp",
+   "works": true
+  },
+  {
+   "name": "Canvas",
+   "file": "Canvas.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Canvas.wmz",
+   "sha1": "f7f08aab9f1b524c1f7307f3c3c974ec9c0a8021",
+   "size": 135346,
+   "preview": "preview/f7f08aab9f1b.webp",
+   "works": true
+  },
+  {
+   "name": "Capetown-Rio",
+   "file": "Capetown-Rio.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Capetown-Rio.wmz",
+   "sha1": "43e37ea7d99df6148f1a6193cc8a3ad000a1ac4a",
+   "size": 350970,
+   "preview": "preview/43e37ea7d99d.webp",
+   "works": true
+  },
+  {
+   "name": "carbon",
+   "file": "carbon.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/carbon.wmz",
+   "sha1": "a668ea180178fc8069b7d6abdfd1208ecc10c683",
+   "size": 21883,
+   "preview": "preview/a668ea180178.webp",
+   "works": true
+  },
+  {
+   "name": "Catwoman",
+   "file": "Catwoman.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Catwoman.wmz",
+   "sha1": "eabcc380333813dff23169aaf89e163a0b55c1af",
+   "size": 4048814,
+   "preview": "preview/eabcc3803338.webp",
+   "works": true
+  },
+  {
+   "name": "CDCase",
+   "file": "CDCase.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/CDCase.wmz",
+   "sha1": "04f90ea2db2c0933ee7417556fdfc9553834a98e",
+   "size": 392468,
+   "preview": "preview/04f90ea2db2c.webp",
+   "works": true
+  },
+  {
+   "name": "cerulean",
+   "file": "cerulean.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/cerulean.wmz",
+   "sha1": "ef90eb7f945576ff3c6073c5de338686ff5c9d3d",
+   "size": 216930,
+   "preview": "preview/ef90eb7f9455.webp",
+   "works": true
+  },
+  {
+   "name": "Chameleon2",
+   "file": "Chameleon2.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Chameleon2.wmz",
+   "sha1": "088de3ee288fde6447fc5bd7b4a39dfd7c935023",
+   "size": 278561,
+   "preview": "preview/088de3ee288f.webp",
+   "works": true
+  },
+  {
+   "name": "Charlies Angels Full Throttle",
+   "file": "Charlies_Angels_Full_Throttle.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Charlies_Angels_Full_Throttle.wmz",
+   "sha1": "a40363954f13da374014b130aba4e2c56f8eb2cc",
+   "size": 872226,
+   "preview": "preview/a40363954f13.webp",
+   "works": true
+  },
+  {
+   "name": "chemical",
+   "file": "chemical.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/chemical.wmz",
+   "sha1": "727cb9d0614738328c959f911e7fb65c3c239312",
+   "size": 292280,
+   "preview": "preview/727cb9d06147.webp",
+   "works": true
+  },
+  {
+   "name": "Chinese New Year 2005",
+   "file": "Chinese New Year 2005.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Chinese%20New%20Year%202005.wmz",
+   "sha1": "c9985b5bf0f803b3f072738389405f1f6d692789",
+   "size": 1512432,
+   "preview": "preview/c9985b5bf0f8.webp",
+   "works": true
+  },
+  {
+   "name": "chucks",
+   "file": "chucks.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/chucks.wmz",
+   "sha1": "fb69c3f1e52a967e4450744842c6974639b1fce4",
+   "size": 102742,
+   "preview": "preview/fb69c3f1e52a.webp",
+   "works": true
+  },
+  {
+   "name": "circle",
+   "file": "circle.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/circle.wmz",
+   "sha1": "5aa179536882f4daf6085fbb00a6a3858ebe4ffc",
+   "size": 55641,
+   "preview": "preview/5aa179536882.webp",
+   "works": true
+  },
+  {
+   "name": "Classic (newer)",
+   "file": "Classic (newer).wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Classic%20%28newer%29.wmz",
+   "sha1": "d7af1f0414a45091ae605be3516d7618f521506a",
+   "size": 25044,
+   "preview": "preview/d7af1f0414a4.webp",
+   "works": true
+  },
+  {
+   "name": "classic beta",
+   "file": "classic beta.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/classic%20beta.wmz",
+   "sha1": "0d9d009b73dfe2ba1c58ac75a1d77e9aae635a12",
+   "size": 23667,
+   "preview": "preview/0d9d009b73df.webp",
+   "works": true
+  },
+  {
+   "name": "Classic",
+   "file": "Classic.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Classic.wmz",
+   "sha1": "ae78beb748a85751b13ff8f4f3d55174ce066b3d",
+   "size": 24252,
+   "preview": "preview/ae78beb748a8.webp",
+   "works": true
+  },
+  {
+   "name": "ClassixCBO",
+   "file": "ClassixCBO.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ClassixCBO.wmz",
+   "sha1": "7ebfea3f7e758fc546ef8569f2234128f4803bc3",
+   "size": 22546,
+   "preview": "preview/7ebfea3f7e75.webp",
+   "works": true
+  },
+  {
+   "name": "ClassixDSB",
+   "file": "ClassixDSB.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ClassixDSB.wmz",
+   "sha1": "31f3d5a5b8a9f842085fb652470c94a8cbe8f414",
+   "size": 22553,
+   "preview": "preview/31f3d5a5b8a9.webp",
+   "works": true
+  },
+  {
+   "name": "ClassixERGO",
+   "file": "ClassixERGO.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ClassixERGO.wmz",
+   "sha1": "4951ae3c5412a375cf7a72b6853ba5bc3d6b9bfd",
+   "size": 22608,
+   "preview": "preview/4951ae3c5412.webp",
+   "works": true
+  },
+  {
+   "name": "ClassixOLV",
+   "file": "ClassixOLV.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ClassixOLV.wmz",
+   "sha1": "1fde1f9d9c7cd6ac32ac9203d976ebd4d4e1f801",
+   "size": 22667,
+   "preview": "preview/1fde1f9d9c7c.webp",
+   "works": true
+  },
+  {
+   "name": "claw",
+   "file": "claw.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/claw.wmz",
+   "sha1": "c001281b554036cab47a5b214db6e18b09fb4122",
+   "size": 102484,
+   "preview": "preview/c001281b5540.webp",
+   "works": true
+  },
+  {
+   "name": "CleanRatingsSkin0-1",
+   "file": "CleanRatingsSkin0-1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/CleanRatingsSkin0-1.wmz",
+   "sha1": "5b4b30c70b22343ec76a91dc4b01b0409edcefc7",
+   "size": 8479,
+   "preview": "preview/5b4b30c70b22.webp",
+   "works": true
+  },
+  {
+   "name": "Cold Mettle",
+   "file": "Cold Mettle (1).wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Cold%20Mettle%20%281%29.wmz",
+   "sha1": "16288851a69819a96d2273dbd627b81cece8182b",
+   "size": 283770,
+   "preview": "preview/16288851a698.webp",
+   "works": true
+  },
+  {
+   "name": "Colorchooser",
+   "file": "Colorchooser.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Colorchooser.wmz",
+   "sha1": "9154a3b6dc225d7a4436823ff99b772ad17b5e4a",
+   "size": 3682,
+   "preview": "preview/9154a3b6dc22.webp",
+   "works": true
+  },
+  {
+   "name": "Combat Flight Simulator 3",
+   "file": "Combat_Flight_Simulator_3.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Combat_Flight_Simulator_3.wmz",
+   "sha1": "2d9a575370fef5e990fc74cfee019b76e7823510",
+   "size": 1882079,
+   "preview": "preview/2d9a575370fe.webp",
+   "works": true
+  },
+  {
+   "name": "compact",
+   "file": "compact.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/compact.wmz",
+   "sha1": "e456c9efc0cc991c35e39811efeb8dab8249d5a6",
+   "size": 184959,
+   "preview": "preview/e456c9efc0cc.webp",
+   "works": true
+  },
+  {
+   "name": "Constantine",
+   "file": "Constantine.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Constantine.wmz",
+   "sha1": "3b2970b05ddb42c5dae8069ddbb6da7b9a565540",
+   "size": 4623036,
+   "preview": "preview/3b2970b05ddb.webp",
+   "works": true
+  },
+  {
+   "name": "Continuum 900SL",
+   "file": "Continuum_900SL.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Continuum_900SL.wmz",
+   "sha1": "55c7e97053c1222559e35c7f8a580560743b98ef",
+   "size": 175336,
+   "preview": "preview/55c7e97053c1.webp",
+   "works": true
+  },
+  {
+   "name": "corona",
+   "file": "corona.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/corona.wmz",
+   "sha1": "7521786b915175e5ce0744bee004c7fe1cf9fd9d",
+   "size": 220834,
+   "preview": "preview/7521786b9151.webp",
+   "works": true
+  },
+  {
+   "name": "cowon",
+   "file": "cowon.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/cowon.wmz",
+   "sha1": "f1e1ab4e379fb2e99ceed33b2be74c985470479c",
+   "size": 99301,
+   "preview": "preview/f1e1ab4e379f.webp",
+   "works": true
+  },
+  {
+   "name": "Creed",
+   "file": "Creed.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Creed.wmz",
+   "sha1": "f37cce6e3e72f95ecc51335d1e135307e22595b2",
+   "size": 749103,
+   "preview": "preview/f37cce6e3e72.webp",
+   "works": true
+  },
+  {
+   "name": "Crimson Skies",
+   "file": "Crimson_Skies.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Crimson_Skies.wmz",
+   "sha1": "f7eda2896705cf6984419607120442800cf6d1ad",
+   "size": 1941317,
+   "preview": "preview/f7eda2896705.webp",
+   "works": true
+  },
+  {
+   "name": "cromo",
+   "file": "cromo.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/cromo.wmz",
+   "sha1": "8cba905698bf0a258821620fd3241c4d933c59ff",
+   "size": 178198,
+   "preview": "preview/8cba905698bf.webp",
+   "works": true
+  },
+  {
+   "name": "Crystal Vision",
+   "file": "Crystal Vision.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Crystal%20Vision.wmz",
+   "sha1": "9b0ea62124482976211fd89a5e368f9e199955f6",
+   "size": 371457,
+   "preview": "preview/9b0ea6212448.webp",
+   "works": true
+  },
+  {
+   "name": "Crystalball",
+   "file": "Crystalball.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Crystalball.wmz",
+   "sha1": "b51eaa4b3b0a54445573964b67d34cfcb158c23e",
+   "size": 833904,
+   "preview": "preview/b51eaa4b3b0a.webp",
+   "works": true
+  },
+  {
+   "name": "CS3D1-0",
+   "file": "CS3D1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/CS3D1-0.wmz",
+   "sha1": "b5c3fd4cd661947e2d08f33329cfc337bdbd86f3",
+   "size": 193752,
+   "preview": "preview/b5c3fd4cd661.webp",
+   "works": true
+  },
+  {
+   "name": "CSChromatose1-0",
+   "file": "CSChromatose1-0 (1).wmz",
+   "url": "https://archive.org/download/wmpskins_202111/CSChromatose1-0%20%281%29.wmz",
+   "sha1": "f7947529312ab83cca71f9a97c3fa6d5a7120c33",
+   "size": 147062,
+   "preview": "preview/f7947529312a.webp",
+   "works": true
+  },
+  {
+   "name": "csMicroSystem1-0",
+   "file": "csMicroSystem1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/csMicroSystem1-0.wmz",
+   "sha1": "53010dc4c4a6f5285f390c6107565171d148644d",
+   "size": 79583,
+   "preview": "preview/53010dc4c4a6.webp",
+   "works": true
+  },
+  {
+   "name": "CSStickler1-0",
+   "file": "CSStickler1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/CSStickler1-0.wmz",
+   "sha1": "749e77ee81cb958eb4460acc546fe386447c23a2",
+   "size": 57701,
+   "preview": "preview/749e77ee81cb.webp",
+   "works": true
+  },
+  {
+   "name": "ctx2",
+   "file": "ctx2.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/ctx2.wmz",
+   "sha1": "3a08cd19cf26ddefd12eb96707b94f1dceb18c4d",
+   "size": 2248213,
+   "preview": "preview/3a08cd19cf26.webp",
+   "works": true
+  },
+  {
+   "name": "Cubist",
+   "file": "Cubist.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Cubist.wmz",
+   "sha1": "e4f79a5eac1a0c4bb0b132069e33fe2c671c94b7",
+   "size": 249838,
+   "preview": "preview/e4f79a5eac1a.webp",
+   "works": true
+  },
+  {
+   "name": "cxt1",
+   "file": "cxt1.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/cxt1.wmz",
+   "sha1": "5a9d20297fb388343b6686e83bd0986f47ea0832",
+   "size": 416865,
+   "preview": "preview/5a9d20297fb3.webp",
+   "works": true
+  },
+  {
+   "name": "cyberchannel",
+   "file": "cyberchannel.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/cyberchannel.wmz",
+   "sha1": "385a3482d0ad8398cb9cfc50ece1b9e1f01378d7",
+   "size": 208487,
+   "preview": "preview/385a3482d0ad.webp",
+   "works": true
+  },
+  {
+   "name": "DaftPlayer",
+   "file": "DaftPlayer.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/DaftPlayer.wmz",
+   "sha1": "fcd6b88aa7358a47534ea7607e07ba876b308239",
+   "size": 188337,
+   "preview": "preview/fcd6b88aa735.webp",
+   "works": true
+  },
+  {
+   "name": "DaRkFuSsIoOn",
+   "file": "DaRkFuSsIoOn.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/DaRkFuSsIoOn.wmz",
+   "sha1": "059aa9f07edc30cf5dbf1765dd1b25996e61840b",
+   "size": 20125085,
+   "preview": "preview/059aa9f07edc.webp",
+   "works": true
+  },
+  {
+   "name": "Darkling",
+   "file": "Darkling.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Darkling.wmz",
+   "sha1": "5d362e7a5a00e9151d4b54e3fbf15d60443be3b2",
+   "size": 4501353,
+   "preview": "preview/5d362e7a5a00.webp",
+   "works": true
+  },
+  {
+   "name": "Dash",
+   "file": "Dash.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Dash.wmz",
+   "sha1": "2176cae81fa5d0ca7a88728b24a300c370eb2339",
+   "size": 19671,
+   "preview": "preview/2176cae81fa5.webp",
+   "works": true
+  },
+  {
+   "name": "Dashboard WMP",
+   "file": "Dashboard WMP.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Dashboard%20WMP.wmz",
+   "sha1": "1b311e31265181f46ed1d789a4c26411135a4f6c",
+   "size": 205825,
+   "preview": "preview/1b311e312651.webp",
+   "works": true
+  },
+  {
+   "name": "Death Star - Darth Vader",
+   "file": "Death Star - Darth Vader.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Death%20Star%20-%20Darth%20Vader.wmz",
+   "sha1": "6d09f04090cf01375bc0724cd363b6aa57fc7762",
+   "size": 884198,
+   "preview": "preview/6d09f04090cf.webp",
+   "works": true
+  },
+  {
+   "name": "Deco",
+   "file": "Deco.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Deco.wmz",
+   "sha1": "4723deee6881fb37451b7ce9a35c8f368594b87b",
+   "size": 200347,
+   "preview": "preview/4723deee6881.webp",
+   "works": true
+  },
+  {
+   "name": "Deep Blue Something",
+   "file": "Deep Blue Something.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Deep%20Blue%20Something.wmz",
+   "sha1": "f2e2fe7a3e0a64aec014cb84039317b275dd1b41",
+   "size": 1089883,
+   "preview": "preview/f2e2fe7a3e0a.webp",
+   "works": true
+  },
+  {
+   "name": "Deep Space Nine",
+   "file": "Deep Space Nine.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Deep%20Space%20Nine.wmz",
+   "sha1": "a0527818fe10f735b5be2d89015a3345b4dc5ed0",
+   "size": 283804,
+   "preview": "preview/a0527818fe10.webp",
+   "works": true
+  },
+  {
+   "name": "deepbluesomething",
+   "file": "deepbluesomething.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/deepbluesomething.wmz",
+   "sha1": "8216bb26ce22c4253bd323f1f013e083903216d3",
+   "size": 1089899,
+   "preview": "preview/8216bb26ce22.webp",
+   "works": true
+  },
+  {
+   "name": "Diamond Rio",
+   "file": "Diamond_Rio.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Diamond_Rio.wmz",
+   "sha1": "6dc4e3a13e83b6d57d806ac9ffc956a4ffa7062c",
+   "size": 643364,
+   "preview": "preview/6dc4e3a13e83.webp",
+   "works": true
+  },
+  {
+   "name": "digitaldj",
+   "file": "digitaldj.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/digitaldj.wmz",
+   "sha1": "1574e7ae903db344154108616e122824e6c1e12f",
+   "size": 421430,
+   "preview": "preview/1574e7ae903d.webp",
+   "works": true
+  },
+  {
+   "name": "Dimensions",
+   "file": "Dimensions.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Dimensions.wmz",
+   "sha1": "c2115de3354ea44551be5beac3dc636b8da0d1bd",
+   "size": 317427,
+   "preview": "preview/c2115de3354e.webp",
+   "works": true
+  },
+  {
+   "name": "Disney Mix Central",
+   "file": "Disney_Mix_Central.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Disney_Mix_Central.wmz",
+   "sha1": "342c078c86eaa24045e995ddbc7c0d468fe4f929",
+   "size": 4969794,
+   "preview": "preview/342c078c86ea.webp",
+   "works": true
+  },
+  {
+   "name": "divx1-0",
+   "file": "divx1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/divx1-0.wmz",
+   "sha1": "edf34d9feb0ec485cecaa85e43028ac821127554",
+   "size": 159723,
+   "preview": "preview/edf34d9feb0e.webp",
+   "works": true
+  },
+  {
+   "name": "dome",
+   "file": "dome.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/dome.wmz",
+   "sha1": "971009196ba751cadbb65e5ad803b3ce87b67110",
+   "size": 103996,
+   "preview": "preview/971009196ba7.webp",
+   "works": true
+  },
+  {
+   "name": "drab",
+   "file": "drab.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/drab.wmz",
+   "sha1": "893f9989256e632871736ab0a36ea29b4b04c83b",
+   "size": 5505,
+   "preview": "preview/893f9989256e.webp",
+   "works": true
+  },
+  {
+   "name": "drabvis",
+   "file": "drabvis.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/drabvis.wmz",
+   "sha1": "2cf3efafc6e3df96a12f79d14b2f5c38bf9eee9a",
+   "size": 5535,
+   "preview": "preview/2cf3efafc6e3.webp",
+   "works": true
+  },
+  {
+   "name": "Dreamcatcher",
+   "file": "Dreamcatcher.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Dreamcatcher.wmz",
+   "sha1": "d1f04339e299e738a6e5cdad5341a59511e76561",
+   "size": 2896539,
+   "preview": "preview/d1f04339e299.webp",
+   "works": true
+  },
+  {
+   "name": "Ducky",
+   "file": "Ducky.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ducky.wmz",
+   "sha1": "52c43d563c79d84ebf7d9e6268aee317fe94cbb9",
+   "size": 117459,
+   "preview": "preview/52c43d563c79.webp",
+   "works": true
+  },
+  {
+   "name": "DX",
+   "file": "DX.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/DX.wmz",
+   "sha1": "21c092b6efa6cf29eef5a1d6fcf6d7bd5ebb7b57",
+   "size": 263343,
+   "preview": null,
+   "works": false
+  },
+  {
+   "name": "Easy Peasy",
+   "file": "Easy_Peasy.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Easy_Peasy.wmz",
+   "sha1": "b849dc24bfb698f6b44c1c23e2e70de39a6841de",
+   "size": 228420,
+   "preview": "preview/b849dc24bfb6.webp",
+   "works": true
+  },
+  {
+   "name": "el l",
+   "file": "el_l.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/el_l.wmz",
+   "sha1": "ed2cec30856e54feb3f412d05f381f13e6510583",
+   "size": 29301,
+   "preview": "preview/ed2cec30856e.webp",
+   "works": true
+  },
+  {
+   "name": "elvis",
+   "file": "elvis.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/elvis.wmz",
+   "sha1": "8c4adb458067c444a78a1982cff4a164cd18a92a",
+   "size": 196900,
+   "preview": "preview/8c4adb458067.webp",
+   "works": true
+  },
+  {
+   "name": "Energy Blue",
+   "file": "Energy Blue.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Energy%20Blue.wmz",
+   "sha1": "c59915028bb4658dd8a96b54c1aebc599387ef33",
+   "size": 1310333,
+   "preview": "preview/c59915028bb4.webp",
+   "works": true
+  },
+  {
+   "name": "Erektorset",
+   "file": "Erektorset.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Erektorset.wmz",
+   "sha1": "9aeb39774526c879cd02a40f8cd6b1f321ed7029",
+   "size": 192389,
+   "preview": "preview/9aeb39774526.webp",
+   "works": true
+  },
+  {
+   "name": "evilheadspace",
+   "file": "evilheadspace.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/evilheadspace.wmz",
+   "sha1": "d0e73323c433540ebd03ffaf30b5834202836fef",
+   "size": 277009,
+   "preview": "preview/d0e73323c433.webp",
+   "works": true
+  },
+  {
+   "name": "FaithHill",
+   "file": "FaithHill.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/FaithHill.wmz",
+   "sha1": "0e505c4caa9d8e6502c8b84e16f0693873a0ad2e",
+   "size": 404682,
+   "preview": "preview/0e505c4caa9d.webp",
+   "works": true
+  },
+  {
+   "name": "Figure8",
+   "file": "Figure8.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Figure8.wmz",
+   "sha1": "48fbcf1211237026f0ad67992d14ce69ea7a5bb1",
+   "size": 155472,
+   "preview": "preview/48fbcf121123.webp",
+   "works": true
+  },
+  {
+   "name": "Firefox 09",
+   "file": "Firefox_09.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Firefox_09.wmz",
+   "sha1": "f529f584f88129edd14ae8c127bdf2606a74e141",
+   "size": 374562,
+   "preview": "preview/f529f584f881.webp",
+   "works": true
+  },
+  {
+   "name": "Fishbowl",
+   "file": "Fishbowl.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Fishbowl.wmz",
+   "sha1": "baaba57e8c93cae9ba4854b401a6fafba50b0b15",
+   "size": 136685,
+   "preview": "preview/baaba57e8c93.webp",
+   "works": true
+  },
+  {
+   "name": "FluxWMP1-0",
+   "file": "FluxWMP1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/FluxWMP1-0.wmz",
+   "sha1": "d2a60c95f7fd0e84e4a994bfc72ecaf7d436a911",
+   "size": 104633,
+   "preview": "preview/d2a60c95f7fd.webp",
+   "works": true
+  },
+  {
+   "name": "fmr10",
+   "file": "fmr10_by_mykel___d6uxzf.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/fmr10_by_mykel___d6uxzf.wmz",
+   "sha1": "a048701bde5c00bdcc56e3385eeda016fc0b1ec1",
+   "size": 65533,
+   "preview": "preview/a048701bde5c.webp",
+   "works": true
+  },
+  {
+   "name": "Frostbite",
+   "file": "Frostbite.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Frostbite.wmz",
+   "sha1": "1ea7e14c9c97a634bd3213b7c616fa508a57db7c",
+   "size": 517811,
+   "preview": "preview/1ea7e14c9c97.webp",
+   "works": true
+  },
+  {
+   "name": "Function 22-4",
+   "file": "Function_22-4.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Function_22-4.wmz",
+   "sha1": "df4566937f8ec3a937e22b124177d0997a981e3a",
+   "size": 49754,
+   "preview": "preview/df4566937f8e.webp",
+   "works": true
+  },
+  {
+   "name": "gadget",
+   "file": "gadget.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/gadget.wmz",
+   "sha1": "a7c6e2b874f716e228a2cf409361a7d88ec77a5f",
+   "size": 92863,
+   "preview": "preview/a7c6e2b874f7.webp",
+   "works": true
+  },
+  {
+   "name": "galaxy s4 windows media player skin",
+   "file": "galaxy_s4_windows_media_player_skin_by_basithbaazz_d8hppn1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/galaxy_s4_windows_media_player_skin_by_basithbaazz_d8hppn1.wmz",
+   "sha1": "987cb8c1f40512bb7518f3543cba6baa89217416",
+   "size": 3126087,
+   "preview": "preview/987cb8c1f405.webp",
+   "works": true
+  },
+  {
+   "name": "Gameboy Media Player",
+   "file": "Gameboy Media Player.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Gameboy%20Media%20Player.wmz",
+   "sha1": "988fe19cb64238e8adb7a2fce580ff9ef7d03d07",
+   "size": 78750,
+   "preview": "preview/988fe19cb642.webp",
+   "works": true
+  },
+  {
+   "name": "Ginger Man",
+   "file": "Ginger Man.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ginger%20Man.wmz",
+   "sha1": "d560b85205b79989b727e1849042df2c1d1a863f",
+   "size": 403439,
+   "preview": "preview/d560b85205b7.webp",
+   "works": true
+  },
+  {
+   "name": "Ginger man",
+   "file": "Ginger_man.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ginger_man.wmz",
+   "sha1": "96bf219bfda584a8ef171b34964cf01958d122a4",
+   "size": 403864,
+   "preview": "preview/96bf219bfda5.webp",
+   "works": true
+  },
+  {
+   "name": "Ginger woman",
+   "file": "Ginger_woman.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ginger_woman.wmz",
+   "sha1": "1ca423961c101ce8b92fdd6fd1aed29eeec9e1db",
+   "size": 479624,
+   "preview": "preview/1ca423961c10.webp",
+   "works": true
+  },
+  {
+   "name": "Glow",
+   "file": "Glow.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Glow.wmz",
+   "sha1": "aa6ffef28a84574c7a5d48007db9e69d1ac40b7c",
+   "size": 83569,
+   "preview": "preview/aa6ffef28a84.webp",
+   "works": true
+  },
+  {
+   "name": "gnome",
+   "file": "gnome.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/gnome.wmz",
+   "sha1": "bffe2a63a28441077389bb52545a0db9a32ce639",
+   "size": 336088,
+   "preview": "preview/bffe2a63a284.webp",
+   "works": true
+  },
+  {
+   "name": "Gold",
+   "file": "Gold.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Gold.wmz",
+   "sha1": "e0565829059c23b8f3d218ba10e656b992174d2a",
+   "size": 450887,
+   "preview": "preview/e0565829059c.webp",
+   "works": true
+  },
+  {
+   "name": "Goo",
+   "file": "Goo.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Goo.wmz",
+   "sha1": "5846708e96b31741c6661022f6f0b9dca752efc2",
+   "size": 399476,
+   "preview": "preview/5846708e96b3.webp",
+   "works": true
+  },
+  {
+   "name": "Gorillaz",
+   "file": "Gorillaz.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Gorillaz.wmz",
+   "sha1": "f84462518d3cdab39b5ab8318ea6f949b6e7c778",
+   "size": 237437,
+   "preview": "preview/f84462518d3c.webp",
+   "works": true
+  },
+  {
+   "name": "Grinch",
+   "file": "Grinch.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Grinch.wmz",
+   "sha1": "529c1638e9ba56c82605bebcaff1ea037375af98",
+   "size": 432090,
+   "preview": "preview/529c1638e9ba.webp",
+   "works": true
+  },
+  {
+   "name": "Gyrosphere",
+   "file": "Gyrosphere.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Gyrosphere.wmz",
+   "sha1": "4e71cde2ad6dcf0304a39e53dc9681bc6dd6e968",
+   "size": 128534,
+   "preview": "preview/4e71cde2ad6d.webp",
+   "works": true
+  },
+  {
+   "name": "Half-Life 2",
+   "file": "Half-Life_2.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Half-Life_2.wmz",
+   "sha1": "2fd0e5920a7e9789026964908f614410d5b3f24a",
+   "size": 3394657,
+   "preview": "preview/2fd0e5920a7e.webp",
+   "works": true
+  },
+  {
+   "name": "Halloween",
+   "file": "Halloween.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Halloween.wmz",
+   "sha1": "1edc529eb6ac5222167632c23995a14bf7021c57",
+   "size": 677914,
+   "preview": "preview/1edc529eb6ac.webp",
+   "works": true
+  },
+  {
+   "name": "Halo 2",
+   "file": "Halo 2.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Halo%202.wmz",
+   "sha1": "ff38a522df0451df490a6ca6d85e4bab05b0a83a",
+   "size": 5239082,
+   "preview": "preview/ff38a522df04.webp",
+   "works": true
+  },
+  {
+   "name": "Harry Potter and the Chamber of Secrets",
+   "file": "Harry_Potter_and_the_Chamber_of_Secrets.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Harry_Potter_and_the_Chamber_of_Secrets.wmz",
+   "sha1": "68926919603f60ba7886b481f8920ab4767296f9",
+   "size": 1729815,
+   "preview": "preview/68926919603f.webp",
+   "works": true
+  },
+  {
+   "name": "headspace beta",
+   "file": "headspace beta.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/headspace%20beta.wmz",
+   "sha1": "2e9ceea2c68432cfcb8e791d6baadc773f8d7066",
+   "size": 242436,
+   "preview": "preview/2e9ceea2c684.webp",
+   "works": true
+  },
+  {
+   "name": "Headspace",
+   "file": "Headspace.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Headspace.wmz",
+   "sha1": "7130d41df30d7271bebbc3b2d781c0a27722f903",
+   "size": 241903,
+   "preview": "preview/7130d41df30d.webp",
+   "works": true
+  },
+  {
+   "name": "heart",
+   "file": "heart.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/heart.wmz",
+   "sha1": "d4fa39d456e25cd2544584ee2a91dba53ffb9a3d",
+   "size": 176600,
+   "preview": "preview/d4fa39d456e2.webp",
+   "works": true
+  },
+  {
+   "name": "Heart Butterfly",
+   "file": "Heart_Butterfly.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Heart_Butterfly.wmz",
+   "sha1": "d5cbfdf08f478fa15c234063fe7e3de528083750",
+   "size": 117799,
+   "preview": "preview/d5cbfdf08f47.webp",
+   "works": true
+  },
+  {
+   "name": "Heavy Equipment",
+   "file": "Heavy Equipment.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Heavy%20Equipment.wmz",
+   "sha1": "d121edfc87ebb7040f48e98bc2a4ee4ec67fb53d",
+   "size": 137684,
+   "preview": "preview/d121edfc87eb.webp",
+   "works": true
+  },
+  {
+   "name": "Hexagon",
+   "file": "Hexagon.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Hexagon.wmz",
+   "sha1": "1bc012ace9efea216f51586777796e08c7d9cc39",
+   "size": 112826,
+   "preview": "preview/1bc012ace9ef.webp",
+   "works": true
+  },
+  {
+   "name": "Hironet",
+   "file": "Hironet.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Hironet.wmz",
+   "sha1": "88a3bdb60c241eb7d323c296b748d1ecf4d357c3",
+   "size": 14745,
+   "preview": "preview/88a3bdb60c24.webp",
+   "works": true
+  },
+  {
+   "name": "HOB",
+   "file": "HOB.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/HOB.wmz",
+   "sha1": "cd61cee7f78455c201b272b1dbb4f7fcefb08812",
+   "size": 799383,
+   "preview": "preview/cd61cee7f784.webp",
+   "works": true
+  },
+  {
+   "name": "holiday skin",
+   "file": "holiday_skin.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/holiday_skin.wmz",
+   "sha1": "f0993d332356b10d981520a7cb2072619b29d1c6",
+   "size": 653223,
+   "preview": "preview/f0993d332356.webp",
+   "works": true
+  },
+  {
+   "name": "Honeycomb",
+   "file": "Honeycomb.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Honeycomb.wmz",
+   "sha1": "781abe413435bca45563a985126bdc5b857e4e3a",
+   "size": 68170,
+   "preview": "preview/781abe413435.webp",
+   "works": true
+  },
+  {
+   "name": "Ice",
+   "file": "Ice.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ice.wmz",
+   "sha1": "0cf1c0520ce7a794eb4e5270b014f0d1a1a49dd5",
+   "size": 641080,
+   "preview": "preview/0cf1c0520ce7.webp",
+   "works": true
+  },
+  {
+   "name": "iconic",
+   "file": "iconic.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/iconic.wmz",
+   "sha1": "e59b72d5172ac4a0ed1f49d4170c3bb22d45c1ac",
+   "size": 36613,
+   "preview": "preview/e59b72d5172a.webp",
+   "works": true
+  },
+  {
+   "name": "ILO",
+   "file": "ILO.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/ILO.wmz",
+   "sha1": "04e7f8f0fa114277703cf44407da136d81f83db9",
+   "size": 338457,
+   "preview": "preview/04e7f8f0fa11.webp",
+   "works": true
+  },
+  {
+   "name": "iMusica",
+   "file": "iMusica.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/iMusica.wmz",
+   "sha1": "b12920e37d3c8c13b7da1df0555eb7c030f5a191",
+   "size": 257048,
+   "preview": "preview/b12920e37d3c.webp",
+   "works": true
+  },
+  {
+   "name": "iphones",
+   "file": "iphones.WMZ",
+   "url": "https://archive.org/download/wmpskins_202111/iphones.WMZ",
+   "sha1": "94b70e50acb4ac7a4735cb878699c96d6043fc38",
+   "size": 700896,
+   "preview": "preview/94b70e50acb4.webp",
+   "works": true
+  },
+  {
+   "name": "iPodTouch",
+   "file": "iPodTouch (1).wmz",
+   "url": "https://archive.org/download/wmpskins_202111/iPodTouch%20%281%29.wmz",
+   "sha1": "01cb6e7fa2a4ec320cb95366002b738b5f667203",
+   "size": 484828,
+   "preview": "preview/01cb6e7fa2a4.webp",
+   "works": true
+  },
+  {
+   "name": "Israeli",
+   "file": "Israeli.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Israeli.wmz",
+   "sha1": "2394589ed2a4a31b1fa32e7fe649d29d90a43b8d",
+   "size": 138815,
+   "preview": "preview/2394589ed2a4.webp",
+   "works": true
+  },
+  {
+   "name": "It's a Magical World",
+   "file": "It's a Magical World.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/It%27s%20a%20Magical%20World.wmz",
+   "sha1": "1a74974f0bc1c25fcd8d069ddbe7edfb61b87a2b",
+   "size": 490636,
+   "preview": "preview/1a74974f0bc1.webp",
+   "works": true
+  },
+  {
+   "name": "Jaws",
+   "file": "Jaws.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Jaws.wmz",
+   "sha1": "d2f70222c7386e10899945a9593014ea9aac828c",
+   "size": 386958,
+   "preview": "preview/d2f70222c738.webp",
+   "works": true
+  },
+  {
+   "name": "jetBar",
+   "file": "jetBar.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/jetBar.wmz",
+   "sha1": "81aafe834e9f55d6a581c780f5185758b71907ca",
+   "size": 399567,
+   "preview": "preview/81aafe834e9f.webp",
+   "works": true
+  },
+  {
+   "name": "Jewel",
+   "file": "Jewel.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Jewel.wmz",
+   "sha1": "e2bb7cfcd6f2ed8b31eb5b2982da1e6e0843d7bc",
+   "size": 627860,
+   "preview": "preview/e2bb7cfcd6f2.webp",
+   "works": true
+  },
+  {
+   "name": "Jordan",
+   "file": "Jordan.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Jordan.wmz",
+   "sha1": "d7b67162687a37669d04d7683e3af7bfceea187e",
+   "size": 621232,
+   "preview": "preview/d7b67162687a.webp",
+   "works": true
+  },
+  {
+   "name": "Josie and the Pussycats",
+   "file": "Josie_and_the_Pussycats.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Josie_and_the_Pussycats.wmz",
+   "sha1": "6407cf8bb3766b085b2eeb0a45a2dbca61311c94",
+   "size": 171437,
+   "preview": "preview/6407cf8bb376.webp",
+   "works": true
+  },
+  {
+   "name": "K800i",
+   "file": "K800i (1).wmz",
+   "url": "https://archive.org/download/wmpskins_202111/K800i%20%281%29.wmz",
+   "sha1": "c48f4e6ba32e27f72b9aaa4fa8dedc99f7dd3bd2",
+   "size": 440934,
+   "preview": "preview/c48f4e6ba32e.webp",
+   "works": true
+  },
+  {
+   "name": "Kakuto Chojin",
+   "file": "Kakuto Chojin.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Kakuto%20Chojin.wmz",
+   "sha1": "3d214113f722e610ed8d801d81bf1f971f347227",
+   "size": 1930201,
+   "preview": "preview/3d214113f722.webp",
+   "works": true
+  },
+  {
+   "name": "Kenwood MP7",
+   "file": "Kenwood_MP7.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Kenwood_MP7.wmz",
+   "sha1": "064c1d82bdc95e1960d4b7211ce2d7af43bb59bd",
+   "size": 1245871,
+   "preview": "preview/064c1d82bdc9.webp",
+   "works": true
+  },
+  {
+   "name": "Kenwood MPXP",
+   "file": "Kenwood_MPXP.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Kenwood_MPXP.wmz",
+   "sha1": "9b787f8f2a45431b8dcf2474d57ca566c9d5eb4e",
+   "size": 1245780,
+   "preview": "preview/9b787f8f2a45.webp",
+   "works": true
+  },
+  {
+   "name": "ketix wmp9 by wardee dteia",
+   "file": "ketix_wmp9_by_wardee_dteia.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ketix_wmp9_by_wardee_dteia.wmz",
+   "sha1": "d3f5fb363291c0a6394a58f9b34b884328ab1ea1",
+   "size": 62678,
+   "preview": "preview/d3f5fb363291.webp",
+   "works": true
+  },
+  {
+   "name": "Kids",
+   "file": "Kids.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Kids.wmz",
+   "sha1": "003bb4072ae0d7008c891385b4be0c093c91cd2b",
+   "size": 139418,
+   "preview": "preview/003bb4072ae0.webp",
+   "works": true
+  },
+  {
+   "name": "Koolskinfortutorial1-0",
+   "file": "Koolskinfortutorial1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Koolskinfortutorial1-0.wmz",
+   "sha1": "689b635970bb8700ca6070e712787b57c35a5fa0",
+   "size": 456511,
+   "preview": "preview/689b635970bb.webp",
+   "works": true
+  },
+  {
+   "name": "KungFuChaos",
+   "file": "KungFuChaos.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/KungFuChaos.wmz",
+   "sha1": "33a69861900afb1295531460bfe1b9e4f6fc5be6",
+   "size": 3958354,
+   "preview": "preview/33a69861900a.webp",
+   "works": true
+  },
+  {
+   "name": "Kwanzaa",
+   "file": "Kwanzaa.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Kwanzaa.wmz",
+   "sha1": "d07ee303588f9b242f8e3813e164789261d187a7",
+   "size": 183993,
+   "preview": "preview/d07ee303588f.webp",
+   "works": true
+  },
+  {
+   "name": "L.C.D.1.01-0",
+   "file": "L.C.D.1.01-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/L.C.D.1.01-0.wmz",
+   "sha1": "80d400bedcec5d774203b7e9957b8cd3b3686651",
+   "size": 61431,
+   "preview": "preview/80d400bedcec.webp",
+   "works": true
+  },
+  {
+   "name": "L.C.D.2.01-0",
+   "file": "L.C.D.2.01-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/L.C.D.2.01-0.wmz",
+   "sha1": "61f785530053687451fc9aaeb910b4b33b2b1650",
+   "size": 27350,
+   "preview": "preview/61f785530053.webp",
+   "works": true
+  },
+  {
+   "name": "LCARS.A",
+   "file": "LCARS.A.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/LCARS.A.wmz",
+   "sha1": "0d4bddb07438355818c2678285074e096a6f6e2d",
+   "size": 35754,
+   "preview": "preview/0d4bddb07438.webp",
+   "works": true
+  },
+  {
+   "name": "LCARS.B",
+   "file": "LCARS.B.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/LCARS.B.wmz",
+   "sha1": "1cb23458c08159c2d4259ca83a88c950b6728a00",
+   "size": 29933,
+   "preview": "preview/1cb23458c081.webp",
+   "works": true
+  },
+  {
+   "name": "LCARS.C",
+   "file": "LCARS.C.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/LCARS.C.wmz",
+   "sha1": "910143700d85ca7b5cb286851323e1fcb71d18b1",
+   "size": 26558,
+   "preview": "preview/910143700d85.webp",
+   "works": true
+  },
+  {
+   "name": "lcd",
+   "file": "lcd.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/lcd.wmz",
+   "sha1": "69bd3c0f3c2817c1e7f422f59a0666ff99b67a18",
+   "size": 36299,
+   "preview": "preview/69bd3c0f3c28.webp",
+   "works": true
+  },
+  {
+   "name": "LCD1-0",
+   "file": "LCD1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/LCD1-0.wmz",
+   "sha1": "47bbfce16335fd8a3eec6e27fb90d76588c3c273",
+   "size": 40644,
+   "preview": "preview/47bbfce16335.webp",
+   "works": true
+  },
+  {
+   "name": "LGKU990",
+   "file": "LGKU990 (1).WMZ",
+   "url": "https://archive.org/download/wmpskins_202111/LGKU990%20%281%29.WMZ",
+   "sha1": "c1b521b47cda820272bb711fd5a1d81fa22bd523",
+   "size": 733813,
+   "preview": "preview/c1b521b47cda.webp",
+   "works": true
+  },
+  {
+   "name": "lines",
+   "file": "lines.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/lines.wmz",
+   "sha1": "f6bd7aa5e0400007514cc89403eb7d7cf9d44a91",
+   "size": 312827,
+   "preview": "preview/f6bd7aa5e040.webp",
+   "works": true
+  },
+  {
+   "name": "livin it skate",
+   "file": "livin_it_skate.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/livin_it_skate.wmz",
+   "sha1": "b0ae4c528b58681a7b0fdeb081b924eb87a17e1d",
+   "size": 7906220,
+   "preview": "preview/b0ae4c528b58.webp",
+   "works": true
+  },
+  {
+   "name": "Lockskin",
+   "file": "Lockskin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Lockskin.wmz",
+   "sha1": "6609e5eeaf001a17eb96ff93f501931e98f3ce94",
+   "size": 356484,
+   "preview": "preview/6609e5eeaf00.webp",
+   "works": true
+  },
+  {
+   "name": "LonghornPrototypeforWMP1-1",
+   "file": "LonghornPrototypeforWMP1-1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/LonghornPrototypeforWMP1-1.wmz",
+   "sha1": "286c4f7ec77c5fd1bbb2f38aaa07758e32f186ed",
+   "size": 113664,
+   "preview": "preview/286c4f7ec77c.webp",
+   "works": true
+  },
+  {
+   "name": "LostPlanet",
+   "file": "LostPlanet.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/LostPlanet.wmz",
+   "sha1": "6084e96ced59d7acc003a0a5f0a0cfc5c30d5354",
+   "size": 6528139,
+   "preview": "preview/6084e96ced59.webp",
+   "works": true
+  },
+  {
+   "name": "LotR",
+   "file": "LotR.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/LotR.wmz",
+   "sha1": "6dc76a51ab446fa3f2f8a8f9b912636d1d33d671",
+   "size": 5102546,
+   "preview": "preview/6dc76a51ab44.webp",
+   "works": true
+  },
+  {
+   "name": "Lumia 920 Baazz",
+   "file": "Lumia_920_Baazz.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Lumia_920_Baazz%20%281%29.wmz",
+   "sha1": "723b28dca53fb05a15aff188ec65521db2ccd4e0",
+   "size": 727965,
+   "preview": "preview/723b28dca53f.webp",
+   "works": true
+  },
+  {
+   "name": "Luminescence",
+   "file": "Luminescence.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Luminescence.wmz",
+   "sha1": "540eb97d9c518b634fb7a0604df2a81d17b5bb4d",
+   "size": 237934,
+   "preview": "preview/540eb97d9c51.webp",
+   "works": true
+  },
+  {
+   "name": "Lunar",
+   "file": "Lunar.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Lunar.wmz",
+   "sha1": "42e529d088c01b5ed05b3e50d6e8788d4073673d",
+   "size": 128057,
+   "preview": "preview/42e529d088c0.webp",
+   "works": true
+  },
+  {
+   "name": "MacOSRemix1-0",
+   "file": "MacOSRemix1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MacOSRemix1-0.wmz",
+   "sha1": "3d56d453c7930833104d57b62b12892c60cdb7bf",
+   "size": 411761,
+   "preview": "preview/3d56d453c793.webp",
+   "works": true
+  },
+  {
+   "name": "macosx1-0",
+   "file": "macosx1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/macosx1-0.wmz",
+   "sha1": "999da7e93a1b96600b4dfc8ee205333da601449b",
+   "size": 28283,
+   "preview": "preview/999da7e93a1b.webp",
+   "works": true
+  },
+  {
+   "name": "macosx media player",
+   "file": "macosx_media_player.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/macosx_media_player%20%281%29.wmz",
+   "sha1": "c0b278be42cdadd729e48d34e4dcacbf3a8162b6",
+   "size": 109360,
+   "preview": "preview/c0b278be42cd.webp",
+   "works": true
+  },
+  {
+   "name": "Main Street",
+   "file": "Main_Street.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Main_Street.wmz",
+   "sha1": "c097af447a5fc2611a32d0c4e2da69ff1a80e6f0",
+   "size": 202768,
+   "preview": "preview/c097af447a5f.webp",
+   "works": true
+  },
+  {
+   "name": "Major League Basebal XP",
+   "file": "Major League Basebal XP.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Major%20League%20Basebal%20XP.wmz",
+   "sha1": "733651eee8acacb8ca4f805efb1bf06555a198be",
+   "size": 1421853,
+   "preview": "preview/733651eee8ac.webp",
+   "works": true
+  },
+  {
+   "name": "Mandalay",
+   "file": "Mandalay.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Mandalay.wmz",
+   "sha1": "2be75f15f78541025f1a42eff1f5c856384a910f",
+   "size": 364556,
+   "preview": "preview/2be75f15f785.webp",
+   "works": true
+  },
+  {
+   "name": "Marmol Green",
+   "file": "Marmol Green.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Marmol%20Green.wmz",
+   "sha1": "526e62545f2380e6224cd76f70f337ae1cea9d52",
+   "size": 110453,
+   "preview": "preview/526e62545f23.webp",
+   "works": true
+  },
+  {
+   "name": "MDU381-0",
+   "file": "MDU381-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MDU381-0.wmz",
+   "sha1": "74ec7b9ea0b391497c216c357e176ef5ed31e814",
+   "size": 272058,
+   "preview": "preview/74ec7b9ea0b3.webp",
+   "works": true
+  },
+  {
+   "name": "Meat1",
+   "file": "Meat1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Meat1.wmz",
+   "sha1": "6b82ade420d31417586f0429248bdf2f0b406dc1",
+   "size": 99526,
+   "preview": "preview/6b82ade420d3.webp",
+   "works": true
+  },
+  {
+   "name": "MechAssault Deluxe",
+   "file": "MechAssault Deluxe.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/MechAssault%20Deluxe.wmz",
+   "sha1": "f43ed8439791fa9046e86cc7e47bfc82f0c0463d",
+   "size": 1867184,
+   "preview": "preview/f43ed8439791.webp",
+   "works": true
+  },
+  {
+   "name": "Medal of Honor Airborne",
+   "file": "Medal of Honor Airborne.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Medal%20of%20Honor%20Airborne.wmz",
+   "sha1": "6141b5b101e1922029ae7bc63a634f6c5291f128",
+   "size": 591984,
+   "preview": "preview/6141b5b101e1.webp",
+   "works": true
+  },
+  {
+   "name": "MediaPad",
+   "file": "MediaPad.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MediaPad.wmz",
+   "sha1": "b77098ec803dd7e5fc9df7a52d1ce5c0e7441dad",
+   "size": 91335,
+   "preview": "preview/b77098ec803d.webp",
+   "works": true
+  },
+  {
+   "name": "MediaPlayerClassicCompact-5",
+   "file": "MediaPlayerClassicCompact-5.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/MediaPlayerClassicCompact-5.wmz",
+   "sha1": "0594419e40e3fa7333250b02995fb68d0c3ea0a4",
+   "size": 21253,
+   "preview": "preview/0594419e40e3.webp",
+   "works": true
+  },
+  {
+   "name": "Melvin",
+   "file": "Melvin.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Melvin.wmz",
+   "sha1": "d9c295bbeea0c3c1c3eff79878c97f2a1f2a5b9a",
+   "size": 78932,
+   "preview": "preview/d9c295bbeea0.webp",
+   "works": true
+  },
+  {
+   "name": "MERBarforMediaPlayer91-0",
+   "file": "MERBarforMediaPlayer91-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MERBarforMediaPlayer91-0.wmz",
+   "sha1": "8031047b2f6db437ded61c45b5a95a2d6c0cbce1",
+   "size": 155842,
+   "preview": "preview/8031047b2f6d.webp",
+   "works": true
+  },
+  {
+   "name": "metal",
+   "file": "metal.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/metal.wmz",
+   "sha1": "813ba0cea5e995f262b939aad1ecd6fdb2a98a73",
+   "size": 72397,
+   "preview": "preview/813ba0cea5e9.webp",
+   "works": true
+  },
+  {
+   "name": "metal2",
+   "file": "metal2.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/metal2.wmz",
+   "sha1": "564014232e58297fa9e5fc2d7f1b23c187ea7cd4",
+   "size": 98936,
+   "preview": "preview/564014232e58.webp",
+   "works": true
+  },
+  {
+   "name": "Metallic",
+   "file": "Metallic.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Metallic.wmz",
+   "sha1": "14c2d6fc748e17ca9f4342a3352054d2e4ae1dfc",
+   "size": 93651,
+   "preview": "preview/14c2d6fc748e.webp",
+   "works": true
+  },
+  {
+   "name": "Metro",
+   "file": "Metro.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Metro.wmz",
+   "sha1": "9068cba85acb7c3253a31c3eb2c2d5e25790070e",
+   "size": 18180,
+   "preview": "preview/9068cba85acb.webp",
+   "works": true
+  },
+  {
+   "name": "MICKEY",
+   "file": "MICKEY.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/MICKEY.wmz",
+   "sha1": "39b5a649d8299b88a05b18a15f351c9b420ea2d7",
+   "size": 42286,
+   "preview": "preview/39b5a649d829.webp",
+   "works": true
+  },
+  {
+   "name": "MicroPlayer1-0",
+   "file": "MicroPlayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MicroPlayer1-0.wmz",
+   "sha1": "863678719ec5372c3c153f4e28d245ce3c5d8bc8",
+   "size": 2306,
+   "preview": "preview/863678719ec5.webp",
+   "works": true
+  },
+  {
+   "name": "Military",
+   "file": "Military.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Military.wmz",
+   "sha1": "30b01a9ba90b05e011b39553da9cd6be3f3bbf13",
+   "size": 404473,
+   "preview": "preview/30b01a9ba90b.webp",
+   "works": true
+  },
+  {
+   "name": "minimal v1 by p00ya d8mr7",
+   "file": "minimal_v1_by_p00ya_d8mr7.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/minimal_v1_by_p00ya_d8mr7.wmz",
+   "sha1": "a7263794920a7b46c8f457b8885556636f5d1b81",
+   "size": 3690,
+   "preview": null,
+   "works": false
+  },
+  {
+   "name": "Miniplayer me",
+   "file": "Miniplayer me.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Miniplayer%20me.wmz",
+   "sha1": "7b877bbc744f158124781e7ed03b3dc3abd6bc3d",
+   "size": 49285,
+   "preview": "preview/7b877bbc744f.webp",
+   "works": true
+  },
+  {
+   "name": "Miniplayer",
+   "file": "Miniplayer.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Miniplayer.wmz",
+   "sha1": "9b682f70c71cc10a45b088bf8a76c4635b366b4f",
+   "size": 49285,
+   "preview": "preview/9b682f70c71c.webp",
+   "works": true
+  },
+  {
+   "name": "Miniplayer 940a",
+   "file": "Miniplayer__940a.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/9SeriesMiniPlayer3-0.wmz",
+   "sha1": "940a148420cd70125fb087ce303ff39cc474224f",
+   "size": 203106,
+   "preview": "preview/940a148420cd.webp",
+   "works": true
+  },
+  {
+   "name": "mobile Project",
+   "file": "mobile Project.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/mobile%20Project.wmz",
+   "sha1": "63c249c4725236875828f2f32a85b975c49a5d60",
+   "size": 195458,
+   "preview": "preview/63c249c47252.webp",
+   "works": true
+  },
+  {
+   "name": "modernblue",
+   "file": "modernblue.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/modernblue.wmz",
+   "sha1": "c9b58d77711d132dc22b5cc8ad9dab4baf2b4d10",
+   "size": 208336,
+   "preview": "preview/c9b58d77711d.webp",
+   "works": true
+  },
+  {
+   "name": "MP11-0",
+   "file": "MP11-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MP11-0.wmz",
+   "sha1": "fcbcc7d8a55624c437563e55a259f0e075e4bb53",
+   "size": 20602,
+   "preview": "preview/fcbcc7d8a556.webp",
+   "works": true
+  },
+  {
+   "name": "mplayer",
+   "file": "mplayer_by_mykel___d8dem3.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/mplayer_by_mykel___d8dem3.wmz",
+   "sha1": "84cdd967b991c7708637131eea27575f7b5a9d74",
+   "size": 147520,
+   "preview": "preview/84cdd967b991.webp",
+   "works": true
+  },
+  {
+   "name": "MSN",
+   "file": "MSN.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/MSN.wmz",
+   "sha1": "3c903b21d65a1cb905748033dc29a6d11a3555ee",
+   "size": 107948,
+   "preview": "preview/3c903b21d65a.webp",
+   "works": true
+  },
+  {
+   "name": "Mtv411.comPlatinumPlayer411",
+   "file": "Mtv411.comPlatinumPlayer411.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Mtv411.comPlatinumPlayer411.wmz",
+   "sha1": "c4992fc9efe0ad14e0c026c064f457479f11727f",
+   "size": 110801,
+   "preview": "preview/c4992fc9efe0.webp",
+   "works": true
+  },
+  {
+   "name": "MunkyNotrix1-0",
+   "file": "MunkyNotrix1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MunkyNotrix1-0.wmz",
+   "sha1": "d26a2eca5cd7976e05ffbb5de999090cef1e5b56",
+   "size": 19466,
+   "preview": "preview/d26a2eca5cd7.webp",
+   "works": true
+  },
+  {
+   "name": "MusicBoy",
+   "file": "MusicBoy.WMZ",
+   "url": "https://archive.org/download/wmpskins_202111/MusicBoy.WMZ",
+   "sha1": "d6607d3cf2243882708fa3b215a752ee142a8100",
+   "size": 24636,
+   "preview": "preview/d6607d3cf224.webp",
+   "works": true
+  },
+  {
+   "name": "my halloween wmp",
+   "file": "my_halloween_wmp.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/my_halloween_wmp.wmz",
+   "sha1": "6b8c1a665da6c8313a566be15d51de16059838b5",
+   "size": 1329528,
+   "preview": "preview/6b8c1a665da6.webp",
+   "works": true
+  },
+  {
+   "name": "MyMiniPlayer",
+   "file": "MyMiniPlayer.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MyMiniPlayer.wmz",
+   "sha1": "f637af0c1d86e6ada87c6ff56214b57aeffcfe52",
+   "size": 57432,
+   "preview": "preview/f637af0c1d86.webp",
+   "works": true
+  },
+  {
+   "name": "MyMiniPlayerXP",
+   "file": "MyMiniPlayerXP.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/MyMiniPlayerXP.wmz",
+   "sha1": "d120d2a9063f8a60c56b8ed5577ee3a969f1db6a",
+   "size": 56751,
+   "preview": "preview/d120d2a9063f.webp",
+   "works": true
+  },
+  {
+   "name": "N5700",
+   "file": "N5700.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/N5700.wmz",
+   "sha1": "ba97e1c5d5529949523a1480822e41d62bf7e58b",
+   "size": 483966,
+   "preview": "preview/ba97e1c5d552.webp",
+   "works": true
+  },
+  {
+   "name": "N76",
+   "file": "N76.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/N76.wmz",
+   "sha1": "5cd9826808ccea11c8333e554024ac3c49b46443",
+   "size": 415137,
+   "preview": "preview/5cd9826808cc.webp",
+   "works": true
+  },
+  {
+   "name": "N81",
+   "file": "N81.WMZ",
+   "url": "https://archive.org/download/wmpskins_202111/N81.WMZ",
+   "sha1": "0f607175901c0fda9687c7812367eedf36967405",
+   "size": 613187,
+   "preview": "preview/0f607175901c.webp",
+   "works": true
+  },
+  {
+   "name": "N95",
+   "file": "N95.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/N95.wmz",
+   "sha1": "0cb1a81679f1adb74d1483994905647a07d7edaa",
+   "size": 1103479,
+   "preview": "preview/0cb1a81679f1.webp",
+   "works": true
+  },
+  {
+   "name": "Na'vi",
+   "file": "Na'vi.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Na%27vi.wmz",
+   "sha1": "1d11319c5f6bb10124a8955ade435dee3146e3e0",
+   "size": 114610,
+   "preview": "preview/1d11319c5f6b.webp",
+   "works": true
+  },
+  {
+   "name": "Nautical",
+   "file": "Nautical.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Nautical.wmz",
+   "sha1": "952876b32e6c2550246f95800b02bb03295464fe",
+   "size": 1525231,
+   "preview": "preview/952876b32e6c.webp",
+   "works": true
+  },
+  {
+   "name": "Navigator",
+   "file": "Navigator.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Navigator.wmz",
+   "sha1": "4223f1356dd6ce51b33de786a6a2cd9380031fc5",
+   "size": 139014,
+   "preview": "preview/4223f1356dd6.webp",
+   "works": true
+  },
+  {
+   "name": "Need for Speed Underground",
+   "file": "Need_for_Speed_Underground.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Need_for_Speed_Underground.wmz",
+   "sha1": "45b7a6a2f310f5a3464225258584e662a6c1ac1e",
+   "size": 5198765,
+   "preview": "preview/45b7a6a2f310.webp",
+   "works": true
+  },
+  {
+   "name": "neoteck",
+   "file": "neoteck.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/neoteck.wmz",
+   "sha1": "30ceaae371a5a634b1791da738d155d5bc13de97",
+   "size": 146633,
+   "preview": "preview/30ceaae371a5.webp",
+   "works": true
+  },
+  {
+   "name": "New Onkyo",
+   "file": "New Onkyo.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/New%20Onkyo.wmz",
+   "sha1": "c8893351f9ca8bbf0b5e6186eceec78455dfefb1",
+   "size": 424893,
+   "preview": "preview/c8893351f9ca.webp",
+   "works": true
+  },
+  {
+   "name": "New Super Mario Bros",
+   "file": "New Super Mario Bros.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/New%20Super%20Mario%20Bros.wmz",
+   "sha1": "7870df76ab1dbbea86c6564965f4942def911890",
+   "size": 863237,
+   "preview": "preview/7870df76ab1d.webp",
+   "works": true
+  },
+  {
+   "name": "New York Yankees XP",
+   "file": "New York Yankees XP.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/New%20York%20Yankees%20XP.wmz",
+   "sha1": "3e2a69575ac0dbf10fd1e475e41989668e9c5273",
+   "size": 1324887,
+   "preview": "preview/3e2a69575ac0.webp",
+   "works": true
+  },
+  {
+   "name": "nexttime eui mediaplayer",
+   "file": "nexttime_eui_mediaplayer.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/nexttime_eui_mediaplayer.wmz",
+   "sha1": "5de4749cf4f601a1af8bf815ef4ca3c20ea0d868",
+   "size": 120245,
+   "preview": "preview/5de4749cf4f6.webp",
+   "works": true
+  },
+  {
+   "name": "Nexus3",
+   "file": "Nexus3.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Nexus3.wmz",
+   "sha1": "59bb6ed0661a35116259b931032773238f7c0e7c",
+   "size": 586528,
+   "preview": "preview/59bb6ed0661a.webp",
+   "works": true
+  },
+  {
+   "name": "Nikon",
+   "file": "Nikon.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Nikon.wmz",
+   "sha1": "8ed10ae09e75145d70fd30ff748799f7b22ced88",
+   "size": 592458,
+   "preview": "preview/8ed10ae09e75.webp",
+   "works": true
+  },
+  {
+   "name": "NoNonsense1-1",
+   "file": "NoNonsense1-1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/No%20Nonsense.wmz",
+   "sha1": "35048adeb1733ac19b7e19a16b0dcae8bf43e603",
+   "size": 32717,
+   "preview": "preview/35048adeb173.webp",
+   "works": true
+  },
+  {
+   "name": "NPR",
+   "file": "NPR.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/NPR.wmz",
+   "sha1": "360e0db9f5eea135f57feb2c45105c9d3cb9ad62",
+   "size": 55625,
+   "preview": "preview/360e0db9f5ee.webp",
+   "works": true
+  },
+  {
+   "name": "NVIDIA",
+   "file": "NVIDIA.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/NVIDIA.wmz",
+   "sha1": "93ef98fe21f82990039a0efb3ab2f0aca81129e5",
+   "size": 5547144,
+   "preview": "preview/93ef98fe21f8.webp",
+   "works": true
+  },
+  {
+   "name": "Ocean",
+   "file": "Ocean.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ocean.wmz",
+   "sha1": "e936c54b7f1862f17dbdc35640bfc285c6c6a73e",
+   "size": 300566,
+   "preview": "preview/e936c54b7f18.webp",
+   "works": true
+  },
+  {
+   "name": "Official Xbox MP71",
+   "file": "Official_Xbox_MP71.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Official_Xbox_MP71.wmz",
+   "sha1": "6706f793eac7240cbd9b2a14a7dbc33b42e2a656",
+   "size": 973285,
+   "preview": "preview/6706f793eac7.webp",
+   "works": true
+  },
+  {
+   "name": "Official Xbox XP",
+   "file": "Official_Xbox_XP.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Official_Xbox_XP.wmz",
+   "sha1": "1830abaeeec9a5b7c744fd5b81280f028f7908fe",
+   "size": 1592692,
+   "preview": "preview/1830abaeeec9.webp",
+   "works": true
+  },
+  {
+   "name": "OfficialDVDProfilerSkin1-1",
+   "file": "OfficialDVDProfilerSkin1-1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/OfficialDVDProfilerSkin1-1.wmz",
+   "sha1": "47fbcfaf7494e68efd650c39db1ee7e8c36d41fd",
+   "size": 184467,
+   "preview": "preview/47fbcfaf7494.webp",
+   "works": true
+  },
+  {
+   "name": "OldnStyle WMP",
+   "file": "OldnStyle_WMP.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/OldnStyle_WMP.wmz",
+   "sha1": "f4a72aa7349056eb3f05772185ce0c23ad9dedf4",
+   "size": 421733,
+   "preview": "preview/f4a72aa73490.webp",
+   "works": true
+  },
+  {
+   "name": "Olympics OS WMP",
+   "file": "Olympics_OS WMP.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Olympics_OS%20WMP.wmz",
+   "sha1": "33c8f4f789d3414423b89ed667db6d4db37140e1",
+   "size": 272275,
+   "preview": "preview/33c8f4f789d3.webp",
+   "works": true
+  },
+  {
+   "name": "Optik",
+   "file": "Optik.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Optik.wmz",
+   "sha1": "0d4ce22e8b66d565965c7f905a16e242fd7da327",
+   "size": 85878,
+   "preview": "preview/0d4ce22e8b66.webp",
+   "works": true
+  },
+  {
+   "name": "Orion",
+   "file": "Orion.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Orion.wmz",
+   "sha1": "b9e1ef84644f8e506ebbcd151ca609139fc661d5",
+   "size": 4144774,
+   "preview": "preview/b9e1ef84644f.webp",
+   "works": true
+  },
+  {
+   "name": "osx-1 media player",
+   "file": "osx-1_media_player.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/osx-1_media_player.wmz",
+   "sha1": "4a8da9f4d7f2d6b4b185c915e2e2041516e9e76e",
+   "size": 33502,
+   "preview": "preview/4a8da9f4d7f2.webp",
+   "works": true
+  },
+  {
+   "name": "osx-2 media player",
+   "file": "osx-2_media_player.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/osx-2_media_player.wmz",
+   "sha1": "a7d0a8906c9d7f96c05953d58ac10ae62551641c",
+   "size": 29587,
+   "preview": "preview/a7d0a8906c9d.webp",
+   "works": true
+  },
+  {
+   "name": "osx media player",
+   "file": "osx_media_player.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/osx_media_player.wmz",
+   "sha1": "e12c3c97b8d6f3eaa716804e8c1bdcdd70eaa657",
+   "size": 32937,
+   "preview": "preview/e12c3c97b8d6.webp",
+   "works": true
+  },
+  {
+   "name": "Ovoid",
+   "file": "Ovoid.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Ovoid.wmz",
+   "sha1": "a087061e3916cc19107dbf8cb3202b4715db88c0",
+   "size": 10805,
+   "preview": "preview/a087061e3916.webp",
+   "works": true
+  },
+  {
+   "name": "PADD2-0",
+   "file": "PADD2-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/PADD2-0.wmz",
+   "sha1": "6fbb856ddae3f5baebe10d33abc60593a1272ff4",
+   "size": 297755,
+   "preview": "preview/6fbb856ddae3.webp",
+   "works": true
+  },
+  {
+   "name": "PastAndBeyond",
+   "file": "PastAndBeyond.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/PastAndBeyond.wmz",
+   "sha1": "da3ef084b2ef8d40a7bbee3e7d05f91a02d045e8",
+   "size": 551283,
+   "preview": "preview/da3ef084b2ef.webp",
+   "works": true
+  },
+  {
+   "name": "PDA",
+   "file": "PDA.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/PDA.wmz",
+   "sha1": "02bc66adf9a147db0129768b43b39aedc5d0ee6c",
+   "size": 20732,
+   "preview": "preview/02bc66adf9a1.webp",
+   "works": true
+  },
+  {
+   "name": "personal",
+   "file": "personal.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/personal.wmz",
+   "sha1": "05105462a63c1b465e0be58fe4d4cade5fde8ead",
+   "size": 326141,
+   "preview": "preview/05105462a63c.webp",
+   "works": true
+  },
+  {
+   "name": "pharaoh",
+   "file": "pharaoh.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/pharaoh.wmz",
+   "sha1": "1c4399b694947234db6a98b198a861ff5e0bc4dc",
+   "size": 201596,
+   "preview": "preview/1c4399b69494.webp",
+   "works": true
+  },
+  {
+   "name": "Pioneer AVIC-N3",
+   "file": "Pioneer AVIC-N3.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Pioneer%20AVIC-N3.wmz",
+   "sha1": "d14aeb47ae76c4ef8c9cf41fc3c2582963b856b9",
+   "size": 1415859,
+   "preview": "preview/d14aeb47ae76.webp",
+   "works": true
+  },
+  {
+   "name": "pixos",
+   "file": "pixos_by_pixtudio_d14ahh.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/pixos_by_pixtudio_d14ahh.wmz",
+   "sha1": "8ffbf388a217e0b04dfc164cb3a738d0c9a837f3",
+   "size": 127800,
+   "preview": "preview/8ffbf388a217.webp",
+   "works": true
+  },
+  {
+   "name": "Plain",
+   "file": "Plain.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Plain.wmz",
+   "sha1": "577376172df0da1868759405c0f0c573f61c073d",
+   "size": 201400,
+   "preview": "preview/577376172df0.webp",
+   "works": true
+  },
+  {
+   "name": "plasmaball",
+   "file": "plasmaball.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/plasmaball.wmz",
+   "sha1": "dc78247ecc2443de710108fbc66db200dbf9f0d0",
+   "size": 89619,
+   "preview": "preview/dc78247ecc24.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Aquarium",
+   "file": "Plus! Aquarium.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Aquarium.wmz",
+   "sha1": "d64c78aa2d88137d3804cedb0a3962febd25f4cb",
+   "size": 519145,
+   "preview": "preview/d64c78aa2d88.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Bionic Dot",
+   "file": "Plus! Bionic Dot.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Bionic%20Dot.wmz",
+   "sha1": "5b784a1d5d2af96010ab84ca88e02644a85353d6",
+   "size": 1092508,
+   "preview": "preview/5b784a1d5d2a.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! da Vinci",
+   "file": "Plus! da Vinci.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20da%20Vinci.wmz",
+   "sha1": "933c4a71064a2601f0f6d83673ca1c355fd5d615",
+   "size": 488912,
+   "preview": "preview/933c4a71064a.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Hard Boiled",
+   "file": "Plus! Hard Boiled.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Hard%20Boiled.wmz",
+   "sha1": "5842136b5c46799b2946db1100034e9450aadc9b",
+   "size": 136260,
+   "preview": "preview/5842136b5c46.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! HueShifter",
+   "file": "Plus! HueShifter.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20HueShifter.wmz",
+   "sha1": "61e03be53a7035c7749fdfaf2186173bf2faa7d4",
+   "size": 262974,
+   "preview": "preview/61e03be53a70.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Mecha",
+   "file": "Plus! Mecha.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Mecha.wmz",
+   "sha1": "797a239005417b71c26d8a9e6fa570ede9033e14",
+   "size": 699426,
+   "preview": "preview/797a23900541.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Nature",
+   "file": "Plus! Nature.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Nature.wmz",
+   "sha1": "d5233fd9b8d3997e003d7f723a3b8b24746a0edf",
+   "size": 490154,
+   "preview": "preview/d5233fd9b8d3.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Plasma Ball",
+   "file": "Plus! Plasma Ball.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Plasma%20Ball.wmz",
+   "sha1": "65fe3015a536bb6713ec95738c5f3c1b6a8005c5",
+   "size": 133967,
+   "preview": "preview/65fe3015a536.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Professional",
+   "file": "Plus! Professional.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Professional.wmz",
+   "sha1": "175a52f2584d820245d5754e196ab76c863c578c",
+   "size": 860385,
+   "preview": "preview/175a52f2584d.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Pulsar",
+   "file": "Plus! Pulsar.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Pulsar.wmz",
+   "sha1": "489e78373dfc5fa4c18b9dd85388380d5c29b1fc",
+   "size": 1003220,
+   "preview": "preview/489e78373dfc.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! SlimLine",
+   "file": "Plus! SlimLine.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20SlimLine.wmz",
+   "sha1": "58302d78d824f6b37b594e26e8d996055d890fd8",
+   "size": 258065,
+   "preview": "preview/58302d78d824.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! Space",
+   "file": "Plus! Space.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21%20Space.wmz",
+   "sha1": "6665331cd728068f638d2f6e78ffd0d3af876f1e",
+   "size": 404697,
+   "preview": "preview/6665331cd728.webp",
+   "works": true
+  },
+  {
+   "name": "Plus! The Bionic Dot",
+   "file": "Plus!_The_Bionic_Dot.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Plus%21_The_Bionic_Dot.wmz",
+   "sha1": "38fb6de8f3938f7e56fa527211ae27c9cac75932",
+   "size": 940132,
+   "preview": "preview/38fb6de8f393.webp",
+   "works": true
+  },
+  {
+   "name": "polygon",
+   "file": "polygon.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/polygon.wmz",
+   "sha1": "76bdfb45a12c5c01d9aa1d7d306c19c580bc2222",
+   "size": 60730,
+   "preview": "preview/76bdfb45a12c.webp",
+   "works": true
+  },
+  {
+   "name": "Porsche Carrera GT",
+   "file": "Porsche Carrera GT.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Porsche%20Carrera%20GT.wmz",
+   "sha1": "36f1f1f45cdc5e3f931d151eed52c8de44df825c",
+   "size": 416855,
+   "preview": "preview/36f1f1f45cdc.webp",
+   "works": true
+  },
+  {
+   "name": "portals",
+   "file": "portals.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/portals.wmz",
+   "sha1": "580d2de7a290153cbf49766f681d37da8ec893ba",
+   "size": 844793,
+   "preview": "preview/580d2de7a290.webp",
+   "works": true
+  },
+  {
+   "name": "PowerToys",
+   "file": "PowerToys.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/PowerToys.wmz",
+   "sha1": "5f7adc295a94154b3913cbeee1ecd76d6f9b0ceb",
+   "size": 265885,
+   "preview": "preview/5f7adc295a94.webp",
+   "works": true
+  },
+  {
+   "name": "PowerToys d1d5",
+   "file": "PowerToys__d1d5.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/PowerToys.wmz",
+   "sha1": "d1d59a2617ecede1ebb4385598ac8a6b104f1d1d",
+   "size": 107050,
+   "preview": "preview/d1d59a2617ec.webp",
+   "works": true
+  },
+  {
+   "name": "pr windows media player skin",
+   "file": "pr_windows_media_player_skin_by_mewt2o_da7vzy.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/pr_windows_media_player_skin_by_mewt2o_da7vzy.wmz",
+   "sha1": "f915d8b0abbcde9d896b5a4e2304cc33302b43eb",
+   "size": 52638,
+   "preview": "preview/f915d8b0abbc.webp",
+   "works": true
+  },
+  {
+   "name": "Predator",
+   "file": "Predator.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Predator.wmz",
+   "sha1": "e92be0fb56f90c2d091c4dbcd17521959a461cc2",
+   "size": 194133,
+   "preview": "preview/e92be0fb56f9.webp",
+   "works": true
+  },
+  {
+   "name": "PresstheGreenButton",
+   "file": "PresstheGreenButton.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/PresstheGreenButton.wmz",
+   "sha1": "7bfd6fadc4d462ae7aee9957283ad7d5a7dcd4f2",
+   "size": 1073116,
+   "preview": "preview/7bfd6fadc4d4.webp",
+   "works": true
+  },
+  {
+   "name": "Primitive",
+   "file": "Primitive.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Primitive.wmz",
+   "sha1": "042184195a6cb58987cdfe2c068985ae791980b5",
+   "size": 490950,
+   "preview": "preview/042184195a6c.webp",
+   "works": true
+  },
+  {
+   "name": "professional",
+   "file": "professional.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/professional.wmz",
+   "sha1": "86eab660f80f4a8d220dcb349038d273b86f4c39",
+   "size": 318684,
+   "preview": "preview/86eab660f80f.webp",
+   "works": true
+  },
+  {
+   "name": "Project Gotham Racing 2",
+   "file": "Project Gotham Racing 2 (1).wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Project%20Gotham%20Racing%202%20%281%29.wmz",
+   "sha1": "48f81d256230dbf0ff3aaee21b72cfcf0546e2ca",
+   "size": 1689708,
+   "preview": "preview/48f81d256230.webp",
+   "works": true
+  },
+  {
+   "name": "Project Gotham Racing 2",
+   "file": "Project Gotham Racing 2.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Project%20Gotham%20Racing%202.wmz",
+   "sha1": "6e1b6d103dbb6cdec2556144a60c2e2b92d78e46",
+   "size": 1092167,
+   "preview": "preview/6e1b6d103dbb.webp",
+   "works": true
+  },
+  {
+   "name": "ProjectGSI1-0",
+   "file": "ProjectGSI1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ProjectGSI1-0.wmz",
+   "sha1": "fffd9507f05f6318ba86fe15ca948dd10b984cec",
+   "size": 101561,
+   "preview": "preview/fffd9507f05f.webp",
+   "works": true
+  },
+  {
+   "name": "protozoa",
+   "file": "protozoa.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/protozoa.wmz",
+   "sha1": "fe2b2a1d22264847c46885e6db7cd27a9d289534",
+   "size": 190257,
+   "preview": "preview/fe2b2a1d2226.webp",
+   "works": true
+  },
+  {
+   "name": "pyrite",
+   "file": "pyrite.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/pyrite.wmz",
+   "sha1": "bb32b8aa82bd78b53684600ae70783d1094aac28",
+   "size": 86406,
+   "preview": "preview/bb32b8aa82bd.webp",
+   "works": true
+  },
+  {
+   "name": "QuantumRedshiftWMPSkin",
+   "file": "QuantumRedshiftWMPSkin.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/QuantumRedshiftWMPSkin.wmz",
+   "sha1": "d626c6573dbb1f1edc149547060d88c9d8e44fe0",
+   "size": 1469691,
+   "preview": "preview/d626c6573dbb.webp",
+   "works": true
+  },
+  {
+   "name": "QuickSilver",
+   "file": "QuickSilver (2).wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/QuickSilver%20%282%29.wmz",
+   "sha1": "d080566873ce1153e3e05481315843a2eb5d5cf2",
+   "size": 916798,
+   "preview": "preview/d080566873ce.webp",
+   "works": true
+  },
+  {
+   "name": "QuickSilver",
+   "file": "QuickSilver.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/QuickSilver.wmz",
+   "sha1": "edac28333e67e234036ffd54854fc50b2f7102fc",
+   "size": 911548,
+   "preview": "preview/edac28333e67.webp",
+   "works": true
+  },
+  {
+   "name": "quicktimeclassic1-0",
+   "file": "quicktimeclassic1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/quicktimeclassic1-0.wmz",
+   "sha1": "eafef581c227dae26e3e4c18d5245084a09b374d",
+   "size": 122660,
+   "preview": "preview/eafef581c227.webp",
+   "works": true
+  },
+  {
+   "name": "quicktimemediaplayer",
+   "file": "quicktimemediaplayer.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/quicktimemediaplayer.wmz",
+   "sha1": "94060cd7ced40c5f6e0dd8691fcd15701aec5677",
+   "size": 98492,
+   "preview": "preview/94060cd7ced4.webp",
+   "works": true
+  },
+  {
+   "name": "rad",
+   "file": "rad.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/rad.wmz",
+   "sha1": "70ccff22c83a2bb5cd0589f1c272529fb1c08b73",
+   "size": 52220,
+   "preview": "preview/70ccff22c83a.webp",
+   "works": true
+  },
+  {
+   "name": "Radial",
+   "file": "Radial.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Radial.wmz",
+   "sha1": "cbf4da022245d139c0123dd1ff85ce05d907376a",
+   "size": 169722,
+   "preview": "preview/cbf4da022245.webp",
+   "works": true
+  },
+  {
+   "name": "Radio",
+   "file": "Radio.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Radio.wmz",
+   "sha1": "dd094bc33ccc9bd01f68a888c453137f0b3e4a46",
+   "size": 52097,
+   "preview": "preview/dd094bc33ccc.webp",
+   "works": true
+  },
+  {
+   "name": "Raptor",
+   "file": "Raptor.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Raptor.wmz",
+   "sha1": "0fb81852730c277a53d8c05758cfcfaae35c2446",
+   "size": 279891,
+   "preview": "preview/0fb81852730c.webp",
+   "works": true
+  },
+  {
+   "name": "Rave-MP",
+   "file": "Rave-MP.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Rave-MP.wmz",
+   "sha1": "3a8429d7cb3265429fdc1256fbd6f6eb0e0459a2",
+   "size": 1401572,
+   "preview": "preview/3a8429d7cb32.webp",
+   "works": true
+  },
+  {
+   "name": "raveworld",
+   "file": "raveworld.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/raveworld.wmz",
+   "sha1": "4969ff18df88e83000430c74e1ca7f1b91c767bd",
+   "size": 247589,
+   "preview": "preview/4969ff18df88.webp",
+   "works": true
+  },
+  {
+   "name": "RCT3",
+   "file": "RCT3.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/RCT3.wmz",
+   "sha1": "feac3274663d07b1877f8ac29f915c7be560d7a6",
+   "size": 3915059,
+   "preview": "preview/feac3274663d.webp",
+   "works": true
+  },
+  {
+   "name": "Real iPod nano 3G skin",
+   "file": "Real_iPod_nano_3G_skin(www.skinbase.org) (1).wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Real_iPod_nano_3G_skin%28www.skinbase.org%29%20%281%29.wmz",
+   "sha1": "dfdc1f398c74510b952953694ee0a09e4e60ffca",
+   "size": 102628,
+   "preview": "preview/dfdc1f398c74.webp",
+   "works": true
+  },
+  {
+   "name": "relic wmp",
+   "file": "relic_wmp_by_navigatsio_d964mg.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/relic_wmp_by_navigatsio_d964mg.wmz",
+   "sha1": "80ee4b0ae80d17df80525f5dec8e40b9b2c1c5c2",
+   "size": 176315,
+   "preview": "preview/80ee4b0ae80d.webp",
+   "works": true
+  },
+  {
+   "name": "Resizable",
+   "file": "Resizable.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Resizable.wmz",
+   "sha1": "a8e4693e1b08a39acaf49a4fa9d07d590cd08feb",
+   "size": 16323,
+   "preview": "preview/a8e4693e1b08.webp",
+   "works": true
+  },
+  {
+   "name": "Revert",
+   "file": "Revert (1).wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Revert%20%281%29.wmz",
+   "sha1": "949e9a2e8318366bb8cbf1e0b438f660efe22d34",
+   "size": 67215,
+   "preview": "preview/949e9a2e8318.webp",
+   "works": true
+  },
+  {
+   "name": "Revert Beta",
+   "file": "Revert Beta.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Revert%20Beta.wmz",
+   "sha1": "9d8e28b2dac3bc3c03a04295ce91b0d0fff00ddc",
+   "size": 64392,
+   "preview": "preview/9d8e28b2dac3.webp",
+   "works": true
+  },
+  {
+   "name": "Revert",
+   "file": "Revert.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Revert.wmz",
+   "sha1": "0c29dc4f0b69ade7efca525ba7ca72255c9d10dd",
+   "size": 66725,
+   "preview": "preview/0c29dc4f0b69.webp",
+   "works": true
+  },
+  {
+   "name": "RevertSuperior1-01",
+   "file": "RevertSuperior1-01.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/RevertSuperior1-01.wmz",
+   "sha1": "98f9133ff301a8e2ff40b4791f521bf414140890",
+   "size": 120809,
+   "preview": "preview/98f9133ff301.webp",
+   "works": true
+  },
+  {
+   "name": "robbie",
+   "file": "robbie.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/robbie.wmz",
+   "sha1": "4b62adc428013a09222afc2b4d028b52ca65bcff",
+   "size": 377741,
+   "preview": "preview/4b62adc42801.webp",
+   "works": true
+  },
+  {
+   "name": "Roboxcube",
+   "file": "Roboxcube.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Roboxcube.wmz",
+   "sha1": "bfc57a275723f0304088d7a3dfd754618f945500",
+   "size": 958968,
+   "preview": "preview/bfc57a275723.webp",
+   "works": true
+  },
+  {
+   "name": "Roman Concept",
+   "file": "Roman Concept.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Roman%20Concept.wmz",
+   "sha1": "ba2c617cdf77d75b0a3f3166fb41b8a1c725f17f",
+   "size": 460092,
+   "preview": "preview/ba2c617cdf77.webp",
+   "works": true
+  },
+  {
+   "name": "roundlet beta",
+   "file": "roundlet beta.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/roundlet%20beta.wmz",
+   "sha1": "d09407069caac00b4ab4718f57f691ce2754b90a",
+   "size": 78830,
+   "preview": "preview/d09407069caa.webp",
+   "works": true
+  },
+  {
+   "name": "Roundlet",
+   "file": "Roundlet.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Roundlet.wmz",
+   "sha1": "5c9e5ab65bdb5b2db19b797a62cb5de4d3f6f0cb",
+   "size": 78682,
+   "preview": "preview/5c9e5ab65bdb.webp",
+   "works": true
+  },
+  {
+   "name": "Rusty",
+   "file": "Rusty.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Rusty.wmz",
+   "sha1": "71c5fb12e5af745133c0e11c0bd2c073f2ad472c",
+   "size": 110046,
+   "preview": "preview/71c5fb12e5af.webp",
+   "works": true
+  },
+  {
+   "name": "sam",
+   "file": "sam.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/sam.wmz",
+   "sha1": "eb521eab91eab31e643fd8ea26112713aa8e39e6",
+   "size": 379372,
+   "preview": "preview/eb521eab91ea.webp",
+   "works": true
+  },
+  {
+   "name": "sankofa skin",
+   "file": "sankofa skin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/sankofa%20skin.wmz",
+   "sha1": "912e2e3f9c39e0424573ccc7c4d76474a778c600",
+   "size": 805923,
+   "preview": "preview/912e2e3f9c39.webp",
+   "works": true
+  },
+  {
+   "name": "saucissesfunkyfresh1-0 1137271917",
+   "file": "saucissesfunkyfresh1-0_1137271917.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/saucissesfunkyfresh1-0_1137271917.wmz",
+   "sha1": "99d5018d276fb7173773c4eb0c6a2fd7bead0401",
+   "size": 866437,
+   "preview": "preview/99d5018d276f.webp",
+   "works": true
+  },
+  {
+   "name": "Science",
+   "file": "Science.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Science.wmz",
+   "sha1": "1957af051a625aaa0c545099d0a2274838b1818a",
+   "size": 627615,
+   "preview": "preview/1957af051a62.webp",
+   "works": true
+  },
+  {
+   "name": "Scooby-Doo 2",
+   "file": "Scooby-Doo_2.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Scooby-Doo_2.wmz",
+   "sha1": "98fa5e1e12c7efbc13fe95c01e1440f1125e3d32",
+   "size": 2384832,
+   "preview": "preview/98fa5e1e12c7.webp",
+   "works": true
+  },
+  {
+   "name": "Secura",
+   "file": "Secura.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Secura.wmz",
+   "sha1": "87120679280f48bca4f4aab43b98cb07d9cbc186",
+   "size": 819535,
+   "preview": "preview/87120679280f.webp",
+   "works": true
+  },
+  {
+   "name": "Shady2-0",
+   "file": "Shady2-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Shady2-0.wmz",
+   "sha1": "03b46c4b7001c73de28b87aa871e4dc903c1e9b2",
+   "size": 168722,
+   "preview": "preview/03b46c4b7001.webp",
+   "works": true
+  },
+  {
+   "name": "SilverPlayer1-0",
+   "file": "SilverPlayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/SilverPlayer1-0.wmz",
+   "sha1": "982e0a4e3540fe354089db1e7a82101d2e5c954f",
+   "size": 70412,
+   "preview": "preview/982e0a4e3540.webp",
+   "works": true
+  },
+  {
+   "name": "Simple",
+   "file": "Simple.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Simple.wmz",
+   "sha1": "aaaf74b896ee9d80d5e4f5430dcb5503d0271bc1",
+   "size": 12367,
+   "preview": "preview/aaaf74b896ee.webp",
+   "works": true
+  },
+  {
+   "name": "simple skin",
+   "file": "simple_skin_by_vmuthal_d27r8vv.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/simple_skin_by_vmuthal_d27r8vv.wmz",
+   "sha1": "d1e285aa7c24b7c66d535500799bec3adbfd4201",
+   "size": 8407,
+   "preview": "preview/d1e285aa7c24.webp",
+   "works": true
+  },
+  {
+   "name": "Simplicity1-0",
+   "file": "Simplicity1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Simplicity1-0.wmz",
+   "sha1": "5ab83e257ba2efb48920eb3efb74ec8feca3ea06",
+   "size": 49729,
+   "preview": "preview/5ab83e257ba2.webp",
+   "works": true
+  },
+  {
+   "name": "Simplicity2-1",
+   "file": "Simplicity2-1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Simplicity2-1.wmz",
+   "sha1": "9d5079f01979f46f73d64960948263e2408be80e",
+   "size": 12456,
+   "preview": "preview/9d5079f01979.webp",
+   "works": true
+  },
+  {
+   "name": "SimplyiMac",
+   "file": "SimplyiMac.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/SimplyiMac.wmz",
+   "sha1": "065e035895cb38e7bb98ce07579a0c612979329e",
+   "size": 32725,
+   "preview": "preview/065e035895cb.webp",
+   "works": true
+  },
+  {
+   "name": "Skin",
+   "file": "Skin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Skin.wmz",
+   "sha1": "069932d22d086a4d3d15214ef97b238bac3b412f",
+   "size": 28472,
+   "preview": "preview/069932d22d08.webp",
+   "works": true
+  },
+  {
+   "name": "skinister media center",
+   "file": "skinister_media_center_by_skinister_do137d.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/skinister_media_center_by_skinister_do137d.wmz",
+   "sha1": "928ec7ce0ce5067ce85af0a385b8a664803cd13a",
+   "size": 1648314,
+   "preview": "preview/928ec7ce0ce5.webp",
+   "works": true
+  },
+  {
+   "name": "Slider BlackBerry",
+   "file": "Slider BlackBerry.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slider%20BlackBerry.wmz",
+   "sha1": "0e5fbb8e8078c2cc0c2235b81da4a0cead8e9298",
+   "size": 47422,
+   "preview": "preview/0e5fbb8e8078.webp",
+   "works": true
+  },
+  {
+   "name": "Slider BlueBerry",
+   "file": "Slider BlueBerry.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slider%20BlueBerry.wmz",
+   "sha1": "a2769f3d4ce83e3d06471a5c06b4ce77407f175d",
+   "size": 48570,
+   "preview": "preview/a2769f3d4ce8.webp",
+   "works": true
+  },
+  {
+   "name": "Slider Citrus",
+   "file": "Slider Citrus.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slider%20Citrus.wmz",
+   "sha1": "0beabb427a6a40ef2269d32ad31793a642cb0925",
+   "size": 46954,
+   "preview": "preview/0beabb427a6a.webp",
+   "works": true
+  },
+  {
+   "name": "Slider Lime",
+   "file": "Slider Lime.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slider%20Lime.wmz",
+   "sha1": "7ce340527509690619973ce9ada5e1a56d5d84f8",
+   "size": 45112,
+   "preview": "preview/7ce340527509.webp",
+   "works": true
+  },
+  {
+   "name": "Slider Orange",
+   "file": "Slider Orange.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slider%20Orange%20%281%29.wmz",
+   "sha1": "5de8b6fef5c3c88d14034ce37b5cb6f2bcaedcc6",
+   "size": 46456,
+   "preview": "preview/5de8b6fef5c3.webp",
+   "works": true
+  },
+  {
+   "name": "Slider Strawberry",
+   "file": "Slider Strawberry.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slider%20Strawberry.wmz",
+   "sha1": "9d3ce21d927d2d521d22a218ad6aeae35fd4e818",
+   "size": 47318,
+   "preview": "preview/9d3ce21d927d.webp",
+   "works": true
+  },
+  {
+   "name": "Slim1-0",
+   "file": "Slim1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Slim1-0.wmz",
+   "sha1": "4de4c51a51d6cbd5f8799bf934f1085bdc176421",
+   "size": 42368,
+   "preview": "preview/4de4c51a51d6.webp",
+   "works": true
+  },
+  {
+   "name": "SlimLine",
+   "file": "SlimLine.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/SlimLine.wmz",
+   "sha1": "111ad6aa7bd9c66a816983cc8d17866fd508db8b",
+   "size": 258275,
+   "preview": "preview/111ad6aa7bd9.webp",
+   "works": true
+  },
+  {
+   "name": "Snecx Compact Player",
+   "file": "Snecx Compact Player.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Snecx%20Compact%20Player.wmz",
+   "sha1": "17e7c133d5dabab108d731772c73fdcfde2bf945",
+   "size": 180974,
+   "preview": "preview/17e7c133d5da.webp",
+   "works": true
+  },
+  {
+   "name": "Soaked1-0",
+   "file": "Soaked1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Soaked1-0.wmz",
+   "sha1": "60fd73d3a63507bcf4a2efd0ac9102dfe564eac8",
+   "size": 527924,
+   "preview": "preview/60fd73d3a635.webp",
+   "works": true
+  },
+  {
+   "name": "SonicBOOM1-0",
+   "file": "SonicBOOM1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/SonicBOOM1-0.wmz",
+   "sha1": "f17f07bf6b8c98e0bc9794ab327e67f33b78e241",
+   "size": 280856,
+   "preview": "preview/f17f07bf6b8c.webp",
+   "works": true
+  },
+  {
+   "name": "Sony Ericsson",
+   "file": "Sony Ericsson.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Sony%20Ericsson.wmz",
+   "sha1": "ca8627dd8fd1d6409963035632db869c42e6a487",
+   "size": 6000608,
+   "preview": "preview/ca8627dd8fd1.webp",
+   "works": true
+  },
+  {
+   "name": "Spider-man",
+   "file": "Spider-man.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Spider-man.wmz",
+   "sha1": "5f3096dea6fed5b3867bdc9ed2a371cb86069887",
+   "size": 278187,
+   "preview": "preview/5f3096dea6fe.webp",
+   "works": true
+  },
+  {
+   "name": "splat",
+   "file": "splat.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/splat.wmz",
+   "sha1": "988f359f5ec7a326cf6b7ffd82b01a89ac49822b",
+   "size": 154969,
+   "preview": "preview/988f359f5ec7.webp",
+   "works": true
+  },
+  {
+   "name": "SplinterCellWMPSkin",
+   "file": "SplinterCellWMPSkin.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/SplinterCellWMPSkin.wmz",
+   "sha1": "7a2dee14f47cd350b56cbf3c88588249aa3e59b4",
+   "size": 994893,
+   "preview": "preview/7a2dee14f47c.webp",
+   "works": true
+  },
+  {
+   "name": "SpongeBob SquarePants WMP10",
+   "file": "SpongeBob SquarePants WMP10.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/SpongeBob%20SquarePants%20WMP10.wmz",
+   "sha1": "e3223be54b0204802355483c6dfe12d2accd27ca",
+   "size": 59928,
+   "preview": "preview/e3223be54b02.webp",
+   "works": true
+  },
+  {
+   "name": "SpongeBob SquarePants WMP11",
+   "file": "SpongeBob SquarePants WMP11.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/SpongeBob%20SquarePants%20WMP11.wmz",
+   "sha1": "07d2392727d1990ccd480dc6619992a393a45a03",
+   "size": 59992,
+   "preview": "preview/07d2392727d1.webp",
+   "works": true
+  },
+  {
+   "name": "sportcartoonfrstSkinwmp1-0",
+   "file": "sportcartoonfrstSkinwmp1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/sportcartoonfrstSkinwmp1-0.wmz",
+   "sha1": "7a0108f033ee7c3ac030f5b138e1044f569dc10d",
+   "size": 105121,
+   "preview": "preview/7a0108f033ee.webp",
+   "works": true
+  },
+  {
+   "name": "Sports",
+   "file": "Sports.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Sports.wmz",
+   "sha1": "b9cfc459914ddd8a55a56e7d3459957a9a5c356f",
+   "size": 337264,
+   "preview": "preview/b9cfc459914d.webp",
+   "works": true
+  },
+  {
+   "name": "springflower",
+   "file": "springflower.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/springflower.wmz",
+   "sha1": "1264a5c2861cf3751d31b3a8afdb722106cfe18f",
+   "size": 107591,
+   "preview": "preview/1264a5c2861c.webp",
+   "works": true
+  },
+  {
+   "name": "STALKER",
+   "file": "STALKER.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/STALKER.wmz",
+   "sha1": "1620bd2a0c514f5820d0bebf6070a443f5e1e72f",
+   "size": 3533248,
+   "preview": "preview/1620bd2a0c51.webp",
+   "works": true
+  },
+  {
+   "name": "stargate",
+   "file": "stargate.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/stargate.wmz",
+   "sha1": "e4c3e5c3ae74e10ec9cec2d6fdfd058c8d05c266",
+   "size": 64501,
+   "preview": "preview/e4c3e5c3ae74.webp",
+   "works": true
+  },
+  {
+   "name": "Stars and Stripes",
+   "file": "Stars and Stripes.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Stars%20and%20Stripes.wmz",
+   "sha1": "ecfb0f5d966da39b2c8fde09e0cbd7bc00bff527",
+   "size": 1322961,
+   "preview": "preview/ecfb0f5d966d.webp",
+   "works": true
+  },
+  {
+   "name": "Stealth",
+   "file": "Stealth.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Stealth.wmz",
+   "sha1": "37bf471b12778a0304c76fa9094e58ca926a4350",
+   "size": 53331,
+   "preview": "preview/37bf471b1277.webp",
+   "works": true
+  },
+  {
+   "name": "Steelix",
+   "file": "Steelix.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Steelix.wmz",
+   "sha1": "ed9882d7646d577268013f15c7401b1105a7c699",
+   "size": 267287,
+   "preview": "preview/ed9882d7646d.webp",
+   "works": true
+  },
+  {
+   "name": "StellarHub",
+   "file": "StellarHub.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/StellarHub.wmz",
+   "sha1": "5173371f82a2424674b2f75e01d7124a073c6fde",
+   "size": 191717,
+   "preview": "preview/5173371f82a2.webp",
+   "works": true
+  },
+  {
+   "name": "STSMini1-0",
+   "file": "STSMini1-0 (2).wmz",
+   "url": "https://archive.org/download/wmpskins_202111/STSMini1-0%20%281%29.wmz",
+   "sha1": "40d2b97433fa614bf793d0fdd8cc7fbc7952e40f",
+   "size": 69870,
+   "preview": "preview/40d2b97433fa.webp",
+   "works": true
+  },
+  {
+   "name": "Summoning",
+   "file": "Summoning.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Summoning.wmz",
+   "sha1": "656aa3c8320dc93f932fce6247cd476f2ab6109b",
+   "size": 56553,
+   "preview": "preview/656aa3c8320d.webp",
+   "works": true
+  },
+  {
+   "name": "Surface",
+   "file": "Surface.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Surface.wmz",
+   "sha1": "967620991f331d48ce5abad320f17ba660220d55",
+   "size": 750639,
+   "preview": "preview/967620991f33.webp",
+   "works": true
+  },
+  {
+   "name": "T3-Skynet Media Player",
+   "file": "T3-Skynet_Media_Player.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/T3-Skynet_Media_Player.wmz",
+   "sha1": "60ecb3d773ae7119c8977585652d3183b0705f11",
+   "size": 2448660,
+   "preview": "preview/60ecb3d773ae.webp",
+   "works": true
+  },
+  {
+   "name": "T3D-SmallPlayer 1.2",
+   "file": "T3D-SmallPlayer_1.2.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/T3D-SmallPlayer_1.2.wmz",
+   "sha1": "eefab7fa537e6c99d7b259e366f727fb22c2a85d",
+   "size": 5967202,
+   "preview": "preview/eefab7fa537e.webp",
+   "works": true
+  },
+  {
+   "name": "TDK",
+   "file": "TDK.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/TDK.wmz",
+   "sha1": "483a12eb0b0eda96085ca4c7faa943dab447235a",
+   "size": 740743,
+   "preview": "preview/483a12eb0b0e.webp",
+   "works": true
+  },
+  {
+   "name": "tdk1",
+   "file": "tdk1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tdk1.wmz",
+   "sha1": "01807e064abc7ca30483869421490c995b78e3df",
+   "size": 744159,
+   "preview": "preview/01807e064abc.webp",
+   "works": true
+  },
+  {
+   "name": "tele",
+   "file": "tele.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tele.wmz",
+   "sha1": "848f62b227408cb40c227f3fb3fe811ad7f1d766",
+   "size": 121762,
+   "preview": "preview/848f62b22740.webp",
+   "works": true
+  },
+  {
+   "name": "Television",
+   "file": "Television.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Television.wmz",
+   "sha1": "22ce10f278cdf223aad21dd83fecf089c2ad2820",
+   "size": 203220,
+   "preview": "preview/22ce10f278cd.webp",
+   "works": true
+  },
+  {
+   "name": "Tellus",
+   "file": "Tellus.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Tellus.wmz",
+   "sha1": "1fa0d30c683cf143ba438e4ae3d1e8dc30760ea6",
+   "size": 189616,
+   "preview": "preview/1fa0d30c683c.webp",
+   "works": true
+  },
+  {
+   "name": "tfreooo",
+   "file": "tfreooo.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/tfreooo.wmz",
+   "sha1": "2186d37f61780183aacf53984f65a946d61d47e5",
+   "size": 3752120,
+   "preview": "preview/2186d37f6178.webp",
+   "works": true
+  },
+  {
+   "name": "The Doobie Brothers",
+   "file": "The_Doobie_Brothers.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/The_Doobie_Brothers.wmz",
+   "sha1": "9fb1494893d552ba713e0ad86494a5db68dc1ec9",
+   "size": 823796,
+   "preview": "preview/9fb1494893d5.webp",
+   "works": true
+  },
+  {
+   "name": "The Last Samurai",
+   "file": "The_Last_Samurai.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/The_Last_Samurai.wmz",
+   "sha1": "a337fa6bd6a58fce2ec2b6e829c3dddf48abcbe3",
+   "size": 3130950,
+   "preview": "preview/a337fa6bd6a5.webp",
+   "works": true
+  },
+  {
+   "name": "The Sentinel v.1.0",
+   "file": "The_Sentinel_v.1.0.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/The_Sentinel_v.1.0.wmz",
+   "sha1": "8f19ba5c648e7d9e0ba974f1b8089d48d12651df",
+   "size": 945252,
+   "preview": "preview/8f19ba5c648e.webp",
+   "works": true
+  },
+  {
+   "name": "The Unit v3",
+   "file": "The_Unit_v3.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/The_Unit_v3.wmz",
+   "sha1": "bcc552e5ab12763bc6a04c62e2dbaf653f2bd55f",
+   "size": 1073598,
+   "preview": "preview/bcc552e5ab12.webp",
+   "works": true
+  },
+  {
+   "name": "TheDMv201-0",
+   "file": "TheDMv201-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TheDMv201-0.wmz",
+   "sha1": "df5c92c08baa91d04914835ddef5d66b086ef9e5",
+   "size": 1901369,
+   "preview": "preview/df5c92c08baa.webp",
+   "works": true
+  },
+  {
+   "name": "TheLimpingToadSkin1-0",
+   "file": "TheLimpingToadSkin1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TheLimpingToadSkin1-0.wmz",
+   "sha1": "db914f9f7b40f3c60c5500ddc79af9ece279e1e4",
+   "size": 212752,
+   "preview": "preview/db914f9f7b40.webp",
+   "works": true
+  },
+  {
+   "name": "TheStick1-0",
+   "file": "TheStick1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TheStick1-0.wmz",
+   "sha1": "de21d49fdf5db8244ef9656e19144fde22e679f1",
+   "size": 84423,
+   "preview": "preview/de21d49fdf5d.webp",
+   "works": true
+  },
+  {
+   "name": "TheStick2-0a",
+   "file": "TheStick2-0a.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TheStick2-0a.wmz",
+   "sha1": "1e456b015c8af8f0e366c77745747c20d6ce2d25",
+   "size": 1146543,
+   "preview": "preview/1e456b015c8a.webp",
+   "works": true
+  },
+  {
+   "name": "TheUnit",
+   "file": "TheUnit.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/TheUnit.wmz",
+   "sha1": "e02b61fe4b8153cf484bba03670ad10965166a07",
+   "size": 1068277,
+   "preview": "preview/e02b61fe4b81.webp",
+   "works": true
+  },
+  {
+   "name": "Thomas",
+   "file": "Thomas.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Thomas.wmz",
+   "sha1": "fff40ece18720f5bfd58a962913024775c1488ae",
+   "size": 981574,
+   "preview": "preview/fff40ece1872.webp",
+   "works": true
+  },
+  {
+   "name": "Time Machine",
+   "file": "Time Machine.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Time%20Machine.wmz",
+   "sha1": "3463e189595205dca007c9df821d7aedc3bf0911",
+   "size": 599670,
+   "preview": "preview/3463e1895952.webp",
+   "works": true
+  },
+  {
+   "name": "TinyMachineCA5P3RvsJuanchisRemix",
+   "file": "TinyMachineCA5P3RvsJuanchisRemix.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TinyMachineCA5P3RvsJuanchisRemix.wmz",
+   "sha1": "1163ba2b56bdd8ed12101acb065bcd8f1ade8500",
+   "size": 23224,
+   "preview": "preview/1163ba2b56bd.webp",
+   "works": true
+  },
+  {
+   "name": "TinyPlayer1-0",
+   "file": "TinyPlayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TinyPlayer1-0%20%281%29.wmz",
+   "sha1": "27a22f8925cc1dd122ad82300fc5003959cbeb72",
+   "size": 28531,
+   "preview": "preview/27a22f8925cc.webp",
+   "works": true
+  },
+  {
+   "name": "TinyPlayer2-0 1114544687",
+   "file": "TinyPlayer2-0_1114544687.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TinyPlayer2-0_1114544687.wmz",
+   "sha1": "79090593348400390e0000d8e98cf307350cfd2b",
+   "size": 40614,
+   "preview": "preview/790905933484.webp",
+   "works": true
+  },
+  {
+   "name": "tinyskin",
+   "file": "tinyskin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tinyskin.wmz",
+   "sha1": "5b999db3af4235119308c767d12377c47511aa24",
+   "size": 41624,
+   "preview": "preview/5b999db3af42.webp",
+   "works": true
+  },
+  {
+   "name": "tinyxp",
+   "file": "tinyxp_by_hci_roger_d1apum.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tinyxp_by_hci_roger_d1apum.wmz",
+   "sha1": "716c203d19e6e028334bf43a0754a5c8308fd3fc",
+   "size": 29974,
+   "preview": "preview/716c203d19e6.webp",
+   "works": true
+  },
+  {
+   "name": "TitlebarXP0-9",
+   "file": "TitlebarXP0-9.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TitlebarXP0-9.wmz",
+   "sha1": "ae5b5b97879d86c1d59f16b50265b9fdfed73442",
+   "size": 73107,
+   "preview": "preview/ae5b5b97879d.webp",
+   "works": true
+  },
+  {
+   "name": "tjd orbiting media player by timmy d dzj2d",
+   "file": "tjd____orbiting_media_player_by_timmy_d_dzj2d.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tjd____orbiting_media_player_by_timmy_d_dzj2d.wmz",
+   "sha1": "a7c47e8173181cb1e85a6fdcd2c91feda023d0b3",
+   "size": 2549,
+   "preview": "preview/a7c47e817318.webp",
+   "works": true
+  },
+  {
+   "name": "TokyoMatrix2-0",
+   "file": "TokyoMatrix2-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/TokyoMatrix2-0.wmz",
+   "sha1": "9c27a50873c0bae4c44ae692664b80affd0e954a",
+   "size": 6437,
+   "preview": "preview/9c27a50873c0.webp",
+   "works": true
+  },
+  {
+   "name": "Tomb Raider 2",
+   "file": "Tomb Raider 2.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Tomb%20Raider%202.wmz",
+   "sha1": "57a4750d04f4d8cdf16b74a8407cdc509e4393eb",
+   "size": 955857,
+   "preview": "preview/57a4750d04f4.webp",
+   "works": true
+  },
+  {
+   "name": "Toothy",
+   "file": "Toothy.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Toothy.wmz",
+   "sha1": "25e5eb15bff869149311bf771c88e90b0cebadba",
+   "size": 43851,
+   "preview": "preview/25e5eb15bff8.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba Chrome",
+   "file": "Toshiba Chrome.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20Chrome.wmz",
+   "sha1": "d4634291503893e531e880af3026b4677a052a3f",
+   "size": 59747,
+   "preview": "preview/d46342915038.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba Hardware",
+   "file": "Toshiba Hardware.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20Hardware.wmz",
+   "sha1": "7ad7d3f0a2f6a2e559258c961338c36f587e2fc9",
+   "size": 67466,
+   "preview": "preview/7ad7d3f0a2f6.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba Left Edge",
+   "file": "Toshiba Left Edge.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20Left%20Edge.wmz",
+   "sha1": "9b181e633880020079188ddbd0ac56cb2704f754",
+   "size": 91407,
+   "preview": "preview/9b181e633880.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba Satellite",
+   "file": "Toshiba Satellite.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20Satellite.wmz",
+   "sha1": "e5d86c7301f27065169975bfe34bb6c93601c404",
+   "size": 174238,
+   "preview": "preview/e5d86c7301f2.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba Stack",
+   "file": "Toshiba Stack.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20Stack.wmz",
+   "sha1": "0ab5dd6e5b235aacd1ccbaad1b82fb5d16b30717",
+   "size": 37351,
+   "preview": "preview/0ab5dd6e5b23.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba TitleBar with song names",
+   "file": "Toshiba TitleBar with song names.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20TitleBar%20with%20song%20names.wmz",
+   "sha1": "cd6e0609f33db791bbdc10c38924c43c6cf00483",
+   "size": 31551,
+   "preview": "preview/cd6e0609f33d.webp",
+   "works": true
+  },
+  {
+   "name": "Toshiba TitleBar",
+   "file": "Toshiba TitleBar.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Toshiba%20TitleBar.wmz",
+   "sha1": "03aceed9ca99115e87a54c494ad6ee3417e98264",
+   "size": 30617,
+   "preview": "preview/03aceed9ca99.webp",
+   "works": true
+  },
+  {
+   "name": "TripleX for 7.1",
+   "file": "TripleX for 7.1.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/TripleX%20for%207.1.wmz",
+   "sha1": "b0072ae58af6c11931430db8128bbfb132718654",
+   "size": 1613808,
+   "preview": "preview/b0072ae58af6.webp",
+   "works": true
+  },
+  {
+   "name": "TripleX for XP",
+   "file": "TripleX for XP.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/TripleX%20for%20XP.wmz",
+   "sha1": "0462774b6c337c642debd2d33fe52450f5bd2751",
+   "size": 1620835,
+   "preview": "preview/0462774b6c33.webp",
+   "works": true
+  },
+  {
+   "name": "Tronnix",
+   "file": "Tronnix.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Tronnix.wmz",
+   "sha1": "a4e1a988f5431a3a4139075c0f5f529edcc955ea",
+   "size": 2229165,
+   "preview": "preview/a4e1a988f543.webp",
+   "works": true
+  },
+  {
+   "name": "tubeframe",
+   "file": "tubeframe.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/tubeframe.wmz",
+   "sha1": "3ff9ddfdcc4bdcf09d615d5fa098e8cd8dc7b531",
+   "size": 114104,
+   "preview": "preview/3ff9ddfdcc4b.webp",
+   "works": true
+  },
+  {
+   "name": "tungsten core black",
+   "file": "tungsten_core_black_by_lindexter_ddw9um.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tungsten_core_black_by_lindexter_ddw9um.wmz",
+   "sha1": "dcc56e999e54b41107024d8eecb705b1b4f7ce74",
+   "size": 137000,
+   "preview": "preview/dcc56e999e54.webp",
+   "works": true
+  },
+  {
+   "name": "tungsten core white",
+   "file": "tungsten_core_white_by_lindexter_ddwa5v.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/tungsten_core_white_by_lindexter_ddwa5v.wmz",
+   "sha1": "bb649b8c225559cf7caaf8e874837eee27cc7c4b",
+   "size": 141071,
+   "preview": "preview/bb649b8c2255.webp",
+   "works": true
+  },
+  {
+   "name": "Tutorial Skin",
+   "file": "Tutorial Skin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Tutorial%20Skin.wmz",
+   "sha1": "693d89bcd12a40a317617f35752d8624c2455b16",
+   "size": 10825,
+   "preview": "preview/693d89bcd12a.webp",
+   "works": true
+  },
+  {
+   "name": "twdskin wmp 10",
+   "file": "twdskin_wmp_10.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/twdskin_wmp_10.wmz",
+   "sha1": "0c0f0ee23d9ba541683116e474ad59fdd94898bc",
+   "size": 2559130,
+   "preview": "preview/0c0f0ee23d9b.webp",
+   "works": true
+  },
+  {
+   "name": "ultranation1-1",
+   "file": "ultranation1-1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/ultranation1-1.wmz",
+   "sha1": "493f6f1f10244cb08cc3e0fec1fd1a9bd6287f46",
+   "size": 73232,
+   "preview": "preview/493f6f1f1024.webp",
+   "works": true
+  },
+  {
+   "name": "Unreal Tournament",
+   "file": "Unreal Tournament.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Unreal%20Tournament.wmz",
+   "sha1": "1caf76709183e2276983aea14b26cf2b77b71802",
+   "size": 894033,
+   "preview": "preview/1caf76709183.webp",
+   "works": true
+  },
+  {
+   "name": "UPRISING",
+   "file": "UPRISING.WMZ",
+   "url": "https://archive.org/download/wmpskins_202111/UPRISING.WMZ",
+   "sha1": "8f8dd31efa358d4f2c2410cc95582be6de97782c",
+   "size": 622858,
+   "preview": "preview/8f8dd31efa35.webp",
+   "works": true
+  },
+  {
+   "name": "Ursula",
+   "file": "Ursula.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Ursula.wmz",
+   "sha1": "bb0f8457e601428fa09b76b27195fc838cc6397c",
+   "size": 302361,
+   "preview": "preview/bb0f8457e601.webp",
+   "works": true
+  },
+  {
+   "name": "US Air Force",
+   "file": "US Air Force.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/US%20Air%20Force.wmz",
+   "sha1": "85cc303e3a7be336123e923a5f7aeeee98f84b16",
+   "size": 1340370,
+   "preview": "preview/85cc303e3a7b.webp",
+   "works": true
+  },
+  {
+   "name": "US Army",
+   "file": "US Army.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/US%20Army.wmz",
+   "sha1": "747d8268d252868529cb038ad61380a933a2515a",
+   "size": 1173725,
+   "preview": "preview/747d8268d252.webp",
+   "works": true
+  },
+  {
+   "name": "US Coast Guard",
+   "file": "US Coast Guard.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/US%20Coast%20Guard.wmz",
+   "sha1": "69b89fab590c332b874fb632b6813c0aa766e3c0",
+   "size": 1409933,
+   "preview": "preview/69b89fab590c.webp",
+   "works": true
+  },
+  {
+   "name": "US Marine Corps",
+   "file": "US Marine Corps.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/US%20Marine%20Corps.wmz",
+   "sha1": "a98e3c895c317ad203a32a910ff60ff351eea0a1",
+   "size": 1407237,
+   "preview": "preview/a98e3c895c31.webp",
+   "works": true
+  },
+  {
+   "name": "US Navy",
+   "file": "US Navy.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/US%20Navy.wmz",
+   "sha1": "a887d0405ff575eeb72382b29722f39275de12c1",
+   "size": 1404113,
+   "preview": "preview/a887d0405ff5.webp",
+   "works": true
+  },
+  {
+   "name": "Utomjording",
+   "file": "Utomjording.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Utomjording.wmz",
+   "sha1": "caf4fb7fdc31935dfc95073395decefeafcb0503",
+   "size": 198515,
+   "preview": "preview/caf4fb7fdc31.webp",
+   "works": true
+  },
+  {
+   "name": "v2 underworld",
+   "file": "v2_underworld.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/v2_underworld.wmz",
+   "sha1": "55ea438c7b93d8fad2a33039dcbed0e2c4db769e",
+   "size": 540831,
+   "preview": "preview/55ea438c7b93.webp",
+   "works": true
+  },
+  {
+   "name": "Vario",
+   "file": "Vario.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Vario.wmz",
+   "sha1": "52d575b41065af26600ecf3c2818c46f87a7fef7",
+   "size": 265758,
+   "preview": "preview/52d575b41065.webp",
+   "works": true
+  },
+  {
+   "name": "Vintage",
+   "file": "Vintage.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Vintage.wmz",
+   "sha1": "259016f266454acaa0cb2d58a2bdccb87feeb28a",
+   "size": 7371,
+   "preview": "preview/259016f26645.webp",
+   "works": true
+  },
+  {
+   "name": "visualstudioplayer1",
+   "file": "visualstudioplayer1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/visualstudioplayer1.wmz",
+   "sha1": "b5a3b0b384fc75efbe26913dba6ae34dd0e638ef",
+   "size": 458290,
+   "preview": "preview/b5a3b0b384fc.webp",
+   "works": true
+  },
+  {
+   "name": "visualstudioplayer2",
+   "file": "visualstudioplayer2.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/visualstudioplayer2.wmz",
+   "sha1": "e23e5f419a1a83684d2646c3b7821068c827fbb5",
+   "size": 540211,
+   "preview": "preview/e23e5f419a1a.webp",
+   "works": true
+  },
+  {
+   "name": "visualstudioplayer3",
+   "file": "visualstudioplayer3.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/visualstudioplayer3.wmz",
+   "sha1": "ad331fab43a6fd44dc9c7f8c22d8e997ade2329f",
+   "size": 357146,
+   "preview": "preview/ad331fab43a6.webp",
+   "works": true
+  },
+  {
+   "name": "Voyager",
+   "file": "Voyager.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Voyager.wmz",
+   "sha1": "67c0a1650531459d79988a3f7ae36bc4b002ae5c",
+   "size": 260879,
+   "preview": "preview/67c0a1650531.webp",
+   "works": true
+  },
+  {
+   "name": "w810",
+   "file": "w810.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/w810.wmz",
+   "sha1": "156f6f509ed3999c7134fe0c36eae9219861e521",
+   "size": 378480,
+   "preview": "preview/156f6f509ed3.webp",
+   "works": true
+  },
+  {
+   "name": "WALL-E",
+   "file": "WALL-E.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/WALL-E.wmz",
+   "sha1": "766df5546e715ec2417f3313b17a8d9298735fe5",
+   "size": 1023802,
+   "preview": "preview/766df5546e71.webp",
+   "works": true
+  },
+  {
+   "name": "wcnwms1-0",
+   "file": "wcnwms1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/wcnwms1-0.wmz",
+   "sha1": "fa9a7582cb64f2d04cc1c18002698d9288f978b5",
+   "size": 37833,
+   "preview": "preview/fa9a7582cb64.webp",
+   "works": true
+  },
+  {
+   "name": "Weeplayer1-0",
+   "file": "Weeplayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Weeplayer1-0.wmz",
+   "sha1": "d955d225dcf18a901c30e16be2ebd4b47453f0ce",
+   "size": 8052,
+   "preview": "preview/d955d225dcf1.webp",
+   "works": true
+  },
+  {
+   "name": "WimpMediaPlayer1-0",
+   "file": "WimpMediaPlayer1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/WimpMediaPlayer1-0.wmz",
+   "sha1": "21291a443b4aaad2045768a2f81dd3b336fca638",
+   "size": 36330,
+   "preview": "preview/21291a443b4a.webp",
+   "works": true
+  },
+  {
+   "name": "Win XP Amp",
+   "file": "Win XP Amp.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Win%20XP%20Amp.wmz",
+   "sha1": "2feb300d61fea44de60cc6ea14412eb6d637e5c2",
+   "size": 146312,
+   "preview": "preview/2feb300d61fe.webp",
+   "works": true
+  },
+  {
+   "name": "winden3-0",
+   "file": "winden3-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/winden3-0.wmz",
+   "sha1": "146736c96c97d0e37ad556cddc49176b54930e46",
+   "size": 3915,
+   "preview": "preview/146736c96c97.webp",
+   "works": true
+  },
+  {
+   "name": "winden3 1",
+   "file": "winden3_1.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/winden3_1.wmz",
+   "sha1": "0ed195e0f83538e7c6b7a9aaccfddaad6d20baf0",
+   "size": 2870,
+   "preview": "preview/0ed195e0f835.webp",
+   "works": true
+  },
+  {
+   "name": "Windows 8 Style WMP Skin",
+   "file": "Windows 8 Style WMP Skin.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Windows%208%20Style%20WMP%20Skin.wmz",
+   "sha1": "7fc19e5c5da4e9d0a6f2d4b407c51fb95780032f",
+   "size": 38375,
+   "preview": "preview/7fc19e5c5da4.webp",
+   "works": true
+  },
+  {
+   "name": "Windows Classic",
+   "file": "Windows Classic.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Windows%20Classic.wmz",
+   "sha1": "255548fdd65f1d8f3fa98f9917f31515200fa1bd",
+   "size": 258896,
+   "preview": "preview/255548fdd65f.webp",
+   "works": true
+  },
+  {
+   "name": "Windows Media Player 11 Compact",
+   "file": "Windows Media Player 11 Compact.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Windows%20Media%20Player%2011%20Compact.wmz",
+   "sha1": "6e5f2257010e3a01e803a5e6b7edfede52ab83c7",
+   "size": 112277,
+   "preview": "preview/6e5f2257010e.webp",
+   "works": true
+  },
+  {
+   "name": "Windows XP",
+   "file": "Windows XP.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/Windows%20XP.wmz",
+   "sha1": "e41350e6fe3b2404ca1229d5d8b18e673ddf9577",
+   "size": 181571,
+   "preview": "preview/e41350e6fe3b.webp",
+   "works": true
+  },
+  {
+   "name": "windows media player 11 v 0 9",
+   "file": "windows_media_player_11_v__0_9_by_masterhack_depj00.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/windows_media_player_11_v__0_9_by_masterhack_depj00.wmz",
+   "sha1": "8074dc45a3df74032e7dfdbd5d576c43472c346c",
+   "size": 116633,
+   "preview": "preview/8074dc45a3df.webp",
+   "works": true
+  },
+  {
+   "name": "Windows XP Media Center Edition",
+   "file": "Windows_XP_Media_Center_Edition.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Windows_XP_Media_Center_Edition.wmz",
+   "sha1": "0817831a3ace1c567bef7a80930731c2ae666c11",
+   "size": 2067817,
+   "preview": "preview/0817831a3ace.webp",
+   "works": true
+  },
+  {
+   "name": "Windows XP Media Center Edition - Enhanced for XPS9",
+   "file": "Windows_XP_Media_Center_Edition_-_Enhanced_for_XPS9.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Windows_XP_Media_Center_Edition_-_Enhanced_for_XPS9.wmz",
+   "sha1": "7559d4da42037b19d3d09160317a7e439fa174f0",
+   "size": 2621419,
+   "preview": "preview/7559d4da4203.webp",
+   "works": true
+  },
+  {
+   "name": "Windowsorange",
+   "file": "Windowsorange.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Windowsorange.wmz",
+   "sha1": "30534feffe130283c7ffac90014eb9fdf7bb4120",
+   "size": 186881,
+   "preview": "preview/30534feffe13.webp",
+   "works": true
+  },
+  {
+   "name": "WinME",
+   "file": "WinME.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/WinME.wmz",
+   "sha1": "489dfa3505c2aaf3d28a0f7c00ce4a690c8fd766",
+   "size": 73493,
+   "preview": "preview/489dfa3505c2.webp",
+   "works": true
+  },
+  {
+   "name": "wmp10 reload",
+   "file": "wmp10_reload.wmz",
+   "url": "https://archive.org/download/windows-media-player-skins-archive/wmp10_reload.wmz",
+   "sha1": "166994fd647de0fa117b3c0d93051f15263157bf",
+   "size": 497628,
+   "preview": "preview/166994fd647d.webp",
+   "works": true
+  },
+  {
+   "name": "wmp11 eclipse v.3",
+   "file": "wmp11_eclipse_v.3.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/wmp11_eclipse_v.3.wmz",
+   "sha1": "4dbec9b6117e40ffc0772c9290dd3ece1069faf7",
+   "size": 1187852,
+   "preview": "preview/4dbec9b6117e.webp",
+   "works": true
+  },
+  {
+   "name": "WMP7touchscreenskin1-0",
+   "file": "WMP7touchscreenskin1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/WMP7touchscreenskin1-0.wmz",
+   "sha1": "3880421319713e9b2fe13048f7b9b66ff404e91d",
+   "size": 310453,
+   "preview": "preview/388042131971.webp",
+   "works": true
+  },
+  {
+   "name": "WMP8 - Redux",
+   "file": "WMP8 - Redux.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/WMP8%20-%20Redux.wmz",
+   "sha1": "735a2fda2da9dbb38e1bf13ce04db01163324af6",
+   "size": 1728181,
+   "preview": "preview/735a2fda2da9.webp",
+   "works": true
+  },
+  {
+   "name": "WMP9 - Redux",
+   "file": "WMP9 - Redux.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/WMP9%20-%20Redux.wmz",
+   "sha1": "09f7844f6d35e8b64f5c77296d0dbf127ffdb583",
+   "size": 2760441,
+   "preview": "preview/09f7844f6d35.webp",
+   "works": true
+  },
+  {
+   "name": "wmp skin nokia 5300",
+   "file": "wmp_skin_nokia_5300_by_vmuthal_d27glyj.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/wmp_skin_nokia_5300_by_vmuthal_d27glyj.wmz",
+   "sha1": "dda100f8346e953ba06102b9a2c41e9b857b77fb",
+   "size": 265288,
+   "preview": "preview/dda100f8346e.webp",
+   "works": true
+  },
+  {
+   "name": "WMTab",
+   "file": "WMTab.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/WMTab.wmz",
+   "sha1": "7c014ecc04309bfe912b3e351854df1e86ce0cb3",
+   "size": 799126,
+   "preview": "preview/7c014ecc0430.webp",
+   "works": true
+  },
+  {
+   "name": "WoW",
+   "file": "WoW.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/WoW.wmz",
+   "sha1": "faad15419677cc5e0516a86f23cc37945ad3a484",
+   "size": 3344639,
+   "preview": "preview/faad15419677.webp",
+   "works": true
+  },
+  {
+   "name": "WWC",
+   "file": "WWC.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/WWC.wmz",
+   "sha1": "1ab0b087fbda95efad258cc5d22b31e8120cbb7d",
+   "size": 1573025,
+   "preview": "preview/1ab0b087fbda.webp",
+   "works": true
+  },
+  {
+   "name": "WWN mp7",
+   "file": "WWN_mp7.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/WWN_mp7.wmz",
+   "sha1": "c8108cb8403d36211dbe2889a4b2694670364f34",
+   "size": 1046756,
+   "preview": "preview/c8108cb8403d.webp",
+   "works": true
+  },
+  {
+   "name": "WWN xp",
+   "file": "WWN_xp.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/WWN_xp.wmz",
+   "sha1": "4b719ec0bff0e0c472cf774c2caea4e45d5c0c53",
+   "size": 830110,
+   "preview": "preview/4b719ec0bff0.webp",
+   "works": true
+  },
+  {
+   "name": "X-ray",
+   "file": "X-ray.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/X-ray.wmz",
+   "sha1": "aeca48f7b699f6d0728ee8105bc90447180c1954",
+   "size": 21483,
+   "preview": "preview/aeca48f7b699.webp",
+   "works": true
+  },
+  {
+   "name": "Xbox Live Skin",
+   "file": "Xbox Live Skin.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Xbox%20Live%20Skin.wmz",
+   "sha1": "2786b1bb976853bcb5d96330fe9255c73c25df20",
+   "size": 2723546,
+   "preview": "preview/2786b1bb9768.webp",
+   "works": true
+  },
+  {
+   "name": "XBOX",
+   "file": "XBOX.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/XBOX.wmz",
+   "sha1": "c05077c56d7acc3981914d426b07d025ff0b04ef",
+   "size": 1595395,
+   "preview": "preview/c05077c56d7a.webp",
+   "works": true
+  },
+  {
+   "name": "XBOX Music Mixer",
+   "file": "XBOX_Music_Mixer.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/XBOX_Music_Mixer.wmz",
+   "sha1": "2b35c6b3bbd796940cc94bfe23050654508f0907",
+   "size": 1350420,
+   "preview": "preview/2b35c6b3bbd7.webp",
+   "works": true
+  },
+  {
+   "name": "Xebish1-0",
+   "file": "Xebish1-0.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/Xebish1-0.wmz",
+   "sha1": "eb21e5b888700b0d3d433acf025d1a1c524014d7",
+   "size": 591069,
+   "preview": "preview/eb21e5b88870.webp",
+   "works": true
+  },
+  {
+   "name": "xsn sports",
+   "file": "xsn_sports.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/xsn_sports.wmz",
+   "sha1": "304ed8e0005086b98736a5762a2b32a2e10771ff",
+   "size": 2875235,
+   "preview": "preview/304ed8e00050.webp",
+   "works": true
+  },
+  {
+   "name": "xstream",
+   "file": "xstream.wmz",
+   "url": "https://archive.org/download/wmpskins_202111/xstream.wmz",
+   "sha1": "23b450b5b2da91b7d7def769a6cf846ec7de1611",
+   "size": 465323,
+   "preview": "preview/23b450b5b2da.webp",
+   "works": true
+  },
+  {
+   "name": "xXx night vision redx",
+   "file": "xXx_night_vision_redx.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/xXx_night_vision_redx.wmz",
+   "sha1": "845224c12538ece00bd3b17effcd40a2fe36bdfb",
+   "size": 1806668,
+   "preview": "preview/845224c12538.webp",
+   "works": true
+  },
+  {
+   "name": "YIL!OMA2K",
+   "file": "YIL!OMA2K.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/YIL%21OMA2K.wmz",
+   "sha1": "30ddc43949fa9574499a529e5bbf0b49ad562429",
+   "size": 444380,
+   "preview": "preview/30ddc43949fa.webp",
+   "works": true
+  },
+  {
+   "name": "Zengarden",
+   "file": "Zengarden.wmz",
+   "url": "https://archive.org/download/windowsmediaplayerskinscollection/Zengarden.wmz",
+   "sha1": "1275eba57f701070cccbb5faf055a4c7b8244989",
+   "size": 164069,
+   "preview": "preview/1275eba57f70.webp",
+   "works": true
+  }
+ ]
+}
